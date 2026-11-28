@@ -1570,5 +1570,18 @@
   "engine": "free",
   "added": 1795801619,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=383989": {
+  "guid": "https://www.wowhead.com/news=383989",
+  "title_en": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+  "title_ru": "Награды за сундуки дани Забытого Города уменьшены при сбросе боссов в WoW: Forever",
+  "summary_ru": "В WoW: Forever прохождение дани в Забытом Городе изменилось: из сундука с данью выпадает меньше добычи за определенные действия во время прохождения.\nДань уважения Забытому Городу\n Эти изменения наград не были подтверждены Blizzard и были обнаружены в ходе тестирования Dire Maul Tribute. Если у вас есть какие-либо дополнительные данные, пожалуйста, сообщите нам об этом в комментариях.",
+  "link": "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+  "pubDate": "Sat, 28 Nov 2026 09:43:54 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56243-dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1795883886,
+  "webhook": true
  }
 }
