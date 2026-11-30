@@ -1609,5 +1609,18 @@
   "engine": "free",
   "added": 1796064930,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384014": {
+  "guid": "https://www.wowhead.com/news=384014",
+  "title_en": "Bugged Reagent Economy Legacy Talent Stops Working After Death in WoW: Forever",
+  "title_ru": "Неисправный талант наследия экономики реагентов перестает работать после смерти в WoW: Forever",
+  "summary_ru": "Талант «Наследие реагентной экономики» по-прежнему вызывает ошибки в WoW: Forever и деактивируется после смерти. \nРуководство по устаревшим точкам\nРеагентная экономика\nЭкономия реагентов — это устаревший талант, требующий 10 предыдущих очков в дереве находчивости, включая 2 очка в «Быстрых и мертвых». Этот талант Наследия был очень популярен, поскольку стоимость реагентов для классовых способностей может быстро увеличиваться. Вот некоторые примеры:\nМагические порталы (например.",
+  "link": "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever",
+  "pubDate": "Mon, 30 Nov 2026 14:07:52 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56262-bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796071441,
+  "webhook": true
  }
 }
