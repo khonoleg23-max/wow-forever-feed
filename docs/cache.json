@@ -1596,5 +1596,18 @@
   "engine": "free",
   "added": 1796052934,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384019": {
+  "guid": "https://www.wowhead.com/news=384019",
+  "title_en": "WoW: Forever PTR Added to Battle.Net Launcher",
+  "title_ru": "WoW: Forever PTR добавлен в программу запуска Battle.Net",
+  "summary_ru": "PTR WoW: Forever теперь добавлен в каталог Battle.net, что указывает на то, что скоро может появиться предварительный просмотр следующего обновления контента!\nНовые рейды WoW: Forever начнутся 9 декабря, и после этого игроки, скорее всего, будут искать новый контент в новом году. Blizzard объявила, что планирует выпускать обновления каждые 4 месяца, а следующий выпуск запланирован на весну 2027 года, согласно дорожной карте.\nПо состоянию на сегодняшнее утро, Битва.",
+  "link": "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher",
+  "pubDate": "Mon, 30 Nov 2026 12:18:50 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56260-wow-forever-ptr-added-to-battle-net-launcher.png",
+  "professions": false,
+  "engine": "free",
+  "added": 1796064930,
+  "webhook": true
  }
 }
