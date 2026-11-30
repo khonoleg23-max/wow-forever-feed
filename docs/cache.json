@@ -1583,5 +1583,18 @@
   "engine": "free",
   "added": 1795883886,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=383263": {
+  "guid": "https://www.wowhead.com/news=383263",
+  "title_en": "Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays",
+  "title_ru": "Вкусные подарки на распродаже «Черной пятницы»: обзор сувениров Gear Store к праздникам",
+  "summary_ru": "Черная пятница — лучшее время года для распродаж, а Киберпонедельник позволяет экономить! В магазине Blizzard Gear Store было представлено несколько выгодных предложений на распродаже этого года, и нам посчастливилось получить некоторые продукты для обзора.",
+  "link": "https://www.wowhead.com/news=383263/black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays",
+  "pubDate": "Mon, 30 Nov 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56256-black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796052934,
+  "webhook": true
  }
 }
