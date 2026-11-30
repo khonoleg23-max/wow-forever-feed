@@ -1622,5 +1622,31 @@
   "engine": "free",
   "added": 1796071441,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384025": {
+  "guid": "https://www.wowhead.com/news=384025",
+  "title_en": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
+  "title_ru": "WoW: Forever номинирован на премию Players' Voice Award на The Game Awards",
+  "summary_ru": "WoW: Forever попала на The Game Awards, став претендентом на премию Players' Voice Award, награду, полностью контролируемую голосованием фанатов.\nПремия «Голос игроков»: The Game Awards\nPlayer's недавно выразил разочарование, увидев, что World of Warcraft не была номинирована на лучшую текущую игру, несмотря на невероятно успешный запуск WoW: Forever и в целом World of Warcraft является активной игрой уже более 20 лет.",
+  "link": "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
+  "pubDate": "Mon, 30 Nov 2026 16:51:51 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56265-wow-forever-nominated-for-players-voice-award-for-the-game-awards.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796079500,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384026": {
+  "guid": "https://www.wowhead.com/news=384026",
+  "title_en": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+  "title_ru": "Ион Хазикостас становится исполнительным продюсером WoW",
+  "summary_ru": "Холли Лонгдейл объявила, что берет на себя новую роль в Blizzard, а Ион Хаззикостас станет новым исполнительным продюсером WoW.\nПривет всем,\nЭти последние пару месяцев были чем-то особенным. Увидев многих из вас лично на BlizzCon и услышав о том, как игры, которые мы создаем, были частью вашей жизни на протяжении многих лет, даже десятилетий, это напомнило мне, как нам повезло делать то, что мы делаем. Затем мы запустили WoW: Forever, и то, что это вдохновило вас и всех нас, просто невероятно.",
+  "link": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
+  "pubDate": "Mon, 30 Nov 2026 15:18:18 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56266-ion-hazzikostas-is-taking-over-as-executive-producer-of-wow.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796079506,
+  "webhook": true
  }
 }
