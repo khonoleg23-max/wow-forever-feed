@@ -1661,5 +1661,18 @@
   "engine": "free",
   "added": 1796139571,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384030": {
+  "guid": "https://www.wowhead.com/news=384030",
+  "title_en": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+  "title_ru": "Тот же еженедельный золотой квест максимального уровня, что и на прошлой неделе в WoW: Forever",
+  "summary_ru": "Благодаря еженедельному сбросу в WoW: Forever стал доступен новый еженедельный квест за золото, тот же, что и на прошлой неделе!\nКак сообщалось ранее, в WoW: Forever есть еженедельный квест максимального уровня, за который можно получить до 100 золотых.",
+  "link": "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
+  "pubDate": "Tue, 01 Dec 2026 10:59:18 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56269-same-weekly-max-level-gold-quest-as-last-week-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796147073,
+  "webhook": true
  }
 }
