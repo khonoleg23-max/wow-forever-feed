@@ -1674,5 +1674,18 @@
   "engine": "free",
   "added": 1796147073,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384036": {
+  "guid": "https://www.wowhead.com/news=384036",
+  "title_en": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+  "title_ru": "Никаких изменений в Ониксии и возможные боссы с заблокированной репутацией: Blizzard выпустила рейд-тизер для WoW: Forever",
+  "summary_ru": "В новом видео Blizzard Blizzard представляет обзор первых рейдов WoW: Forever, который не включает в себя никаких изменений Ониксии и возможных боссов с возможностью повторной блокировки. \nКурганные глубины\nBarrow Deeps — это совершенно новый рейд для 10 игроков и 8 боссов. \nВ начале есть массивная запертая дверь, ведущая в последнюю часть тюрьмы, но поначалу она недоступна.\nСначала вам нужно победить первых 5 боссов.",
+  "link": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
+  "pubDate": "Tue, 01 Dec 2026 12:20:52 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56276-no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796161744,
+  "webhook": true
  }
 }
