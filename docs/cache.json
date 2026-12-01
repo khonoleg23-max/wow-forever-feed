@@ -1687,5 +1687,18 @@
   "engine": "free",
   "added": 1796161744,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384039": {
+  "guid": "https://www.wowhead.com/news=384039",
+  "title_en": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
+  "title_ru": "Больше здоровья от выносливости и более полезная еда — исправления WoW: Forever от 1 декабря",
+  "summary_ru": "Blizzard увеличила количество здоровья, получаемого от выносливости, а также увеличила урон существ в WoW: Forever. Кроме того, употребление или употребление пищи теперь восстанавливает на 25% больше здоровья и маны. \n1 декабря 2026 г.\nКлассы\nВыносливость теперь дает 15 единиц здоровья за очко (было 10 единиц здоровья за очко) выносливости выше 20 единиц выносливости.\nЗдоровье, получаемое от бинтов, еды и лечебных зелий (включая зелья омоложения и обесцвечивания), увеличено на 25%.\nМана, получаемая от напитков, увеличена на 25%.",
+  "link": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
+  "pubDate": "Tue, 01 Dec 2026 16:03:48 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56280-more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796168085,
+  "webhook": true
  }
 }
