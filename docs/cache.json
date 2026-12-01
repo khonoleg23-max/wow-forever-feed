@@ -1648,5 +1648,18 @@
   "engine": "free",
   "added": 1796079506,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384011": {
+  "guid": "https://www.wowhead.com/news=384011",
+  "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+  "title_ru": "Все известные биомы в WoW: Forever — где их найти, как для них подготовиться",
+  "summary_ru": "Хотя в WoW: Forever вокруг Азерота всегда существовали разные экосистемы, биомы будут значить для игроков больше, чем просто вероятность того, что будет идти такой сильный снег, что вы не сможете увидеть этот день.\nОбзорное руководство по биомам\nВ WoW: Forever сила многих предметов, таких как безделушки, зависит от биома, в котором находится игрок.",
+  "link": "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
+  "pubDate": "Tue, 01 Dec 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56257-all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796139571,
+  "webhook": true
  }
 }
