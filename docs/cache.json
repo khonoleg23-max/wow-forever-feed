@@ -1700,5 +1700,31 @@
   "engine": "free",
   "added": 1796168085,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=383976": {
+  "guid": "https://www.wowhead.com/news=383976",
+  "title_en": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
+  "title_ru": "Быстрее зарабатывайте репутацию в сфере торговли Азерота и снабжения Дуротара в WoW: Forever",
+  "summary_ru": "В WoW: Forever игроки смогут быстрее заработать репутацию в Торговом управлении Азерота и в Службе снабжения и логистики Дуротара, как только достигнут Дружелюбия с любой из фракций, благодаря поддельной квитанции о доставке.",
+  "link": "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
+  "pubDate": "Wed, 02 Dec 2026 10:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56224-earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796243514,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384018": {
+  "guid": "https://www.wowhead.com/news=384018",
+  "title_en": "Forever Alone: Self-Found and Under-Leveled in Forever",
+  "title_ru": "Forever Alone: ​​Самостоятельный поиск и низкий уровень в Forever",
+  "summary_ru": "В то время как многие игроки Forever приближаются к 60-летию и готовятся к рейдам со своими гильдиями, Bonniesdad отправляется в это путешествие совершенно по-другому. Вечно одинокий, самонайденный и низкоуровневый. Bonniesdad подошел к World of Warcraft с довольно уникальной точки зрения и документирует это в виде серии на YouTube.",
+  "link": "https://www.wowhead.com/news=384018/forever-alone-self-found-and-under-leveled-in-forever",
+  "pubDate": "Wed, 02 Dec 2026 08:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56259-forever-alone-self-found-and-under-leveled-in-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796243519,
+  "webhook": true
  }
 }
