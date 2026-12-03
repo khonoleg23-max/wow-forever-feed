@@ -1752,5 +1752,44 @@
   "engine": "free",
   "added": 1796320597,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384072": {
+  "guid": "https://www.wowhead.com/news=384072",
+  "title_en": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
+  "title_ru": "WoW: первое легендарное оружие Forever — посох целителя",
+  "summary_ru": "Blizzard подтвердила, что первая легендарка WoW: Forever — это посох целителя!\nПочти месяц назад Blizzard представила первую легендарную игру WoW: Forever — Талдрамир, Шепчущий Лес. Хотя они и выяснили, что это был легендарный посох, никаких подробностей о нем не было подтверждено... до сих пор!\nВ сегодняшнем подкасте WoW: Forever Blizzard подтвердили, что Легендарный посох действительно является посохом целителя. \nРоуэн РайдерЭто легендарный целитель.",
+  "link": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
+  "pubDate": "Thu, 03 Dec 2026 13:30:16 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56321-wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796327036,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384074": {
+  "guid": "https://www.wowhead.com/news=384074",
+  "title_en": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
+  "title_ru": "Новый рейд на 10 игроков в пиратском стиле представлен в подкасте Forever",
+  "summary_ru": "В последнем подкасте WoW: Forever разработчики анонсировали новый пиратский рейд на 10 игроков, который появится в будущем!\nКадры трейлера — в конце подкаста.",
+  "link": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+  "pubDate": "Thu, 03 Dec 2026 12:55:41 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56318-new-pirate-themed-10-player-raid-teased-in-forever-podcast.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796327041,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384066": {
+  "guid": "https://www.wowhead.com/news=384066",
+  "title_en": "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
+  "title_ru": "Blizzard подтверждает, что в новом WoW: Forever Raid боссы с заблокированной репутацией",
+  "summary_ru": "Ведущий дизайнер столкновений Майкл Нуталс подтвердил, что, вероятно, потребуется больше недели, чтобы открыть дверь к последним рейдовым боссам рейда Barrow Deeps. \nWoW: Навсегда Рейды\nНедавнее видео показало запертую дверь, ведущую к последним боссам рейда в Курганной Глубине, и показало, что для создания ключа необходима репутация.",
+  "link": "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+  "pubDate": "Thu, 03 Dec 2026 12:02:31 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56307-blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid.png",
+  "professions": false,
+  "engine": "free",
+  "added": 1796327045,
+  "webhook": true
  }
 }
