@@ -1726,5 +1726,31 @@
   "engine": "free",
   "added": 1796243519,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384064": {
+  "guid": "https://www.wowhead.com/news=384064",
+  "title_en": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+  "title_ru": "Подкаст WoW: Forever. Эпизод 9. Готовьтесь к рейдам",
+  "summary_ru": "Вышел последний выпуск подкаста WoW: Forever, в котором рассказывается обо всем, что касается рейдов!\nПервые рейды WoW: Forever выйдут на следующей неделе, а в подкасте WoW: Forever на этой неделе обсуждаются сложность, игровое тестирование, вдохновение, легендарная техника и многое другое!",
+  "link": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+  "pubDate": "Thu, 03 Dec 2026 11:06:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56305-wow-forever-podcast-episode-9-get-ready-for-raiding.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796320594,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384055": {
+  "guid": "https://www.wowhead.com/news=384055",
+  "title_en": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
+  "title_ru": "Ворваться в тюрьму Алькас: новое подземелье в WoW: Forever",
+  "summary_ru": "Тюрьма Алькас — это новое подземелье, в котором бросают вызов игрокам уровней 48–53 в WoW: Forever. Взгляните на квесты и награды, которые вы найдете внутри!\nРуководство по подземельям тюрьмы Алькас\nВ нашем путеводителе по подземельям есть все, что вам нужно для прохождения этого подземелья: где его найти, стратегии боссов, примечательный мусор и многое другое. Следите за обновлениями нашего журнала подземелий!\nНовое подземелье: тюрьма Альказ\nТюрьма Алькас — это подземелье для игроков 48–53 уровней, расположенное в Пылевых топях.",
+  "link": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+  "pubDate": "Thu, 03 Dec 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56301-break-into-alcaz-prison-new-dungeon-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796320597,
+  "webhook": true
  }
 }
