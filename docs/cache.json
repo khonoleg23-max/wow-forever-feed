@@ -1791,5 +1791,70 @@
   "engine": "free",
   "added": 1796327045,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384092": {
+  "guid": "https://www.wowhead.com/news=384092",
+  "title_en": "Tier Set Bonuses Updated for WoW: Forever's First Raid Tier",
+  "title_ru": "Обновлены бонусы наборов уровней для WoW: первый рейдовый уровень Forever",
+  "summary_ru": "Бонусы предстоящих наборов уровней WoW: Forever были обновлены на основных серверах!\n Это исправления, которые были применены к работающим серверам. Возможно, это не окончательный набор изменений, и, возможно, нас ждут новые изменения. \nРанее Blizzard раскрыла характеристики многих созданных предметов из первого рейдового уровня WoW: Forever. За это время Blizzard подтвердила Wowhead, что бонусы набора являются временными и будут обновлены.",
+  "link": "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
+  "pubDate": "Thu, 03 Dec 2026 19:17:27 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56334-tier-set-bonuses-updated-for-wow-forevers-first-raid-tier.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796349398,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384091": {
+  "guid": "https://www.wowhead.com/news=384091",
+  "title_en": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
+  "title_ru": "Исправление таланта «Око за око» — исправления WoW: Forever от 3 декабря",
+  "summary_ru": "Blizzard опубликовала исправления WoW: Forever на сегодня, в том числе исправление таланта «Око за око» паладина Возмездия и не открывающихся ворот Стратхольма. \nИсправления\n3 декабря 2026 г.\nКлассы\nИсправлена ошибка, из-за которой положительные эффекты «Дани Забытому Городу» сохранялись даже после смерти.\nПаладин\n Возмездие\n Исправлена ошибка, из-за которой способность «Око за око» наносила урон текущей цели паладина, а не цели, поразившей его.",
+  "link": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
+  "pubDate": "Thu, 03 Dec 2026 18:10:01 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56330-eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796349404,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384088": {
+  "guid": "https://www.wowhead.com/news=384088",
+  "title_en": "Dire Maul Tribute Buffs No Longer Persist Through Death",
+  "title_ru": "Усиления дани Забытого Города больше не сохраняются даже после смерти",
+  "summary_ru": "Благодаря последним исправлениям усиления «Дани Забытому Городу» больше не сохраняются даже после смерти. \nДань уважения Забытому Городу\nВ Забытом Городе: Север за выполнение задания Дань Забытому Городу и оставление в живых предыдущих боссов можно получить особую добычу. Это отличный вариант для получения золота, но за каждого стража, которого вы оставите в живых, игроки получат один из трех усилений:\nСмекалка Слип'кика\nСвирепость Фенгуса\nОтвага Мол'дара\nЭти положительные эффекты действуют в течение 2 часов и ранее сохранялись после смерти.",
+  "link": "https://www.wowhead.com/news=384088/dire-maul-tribute-buffs-no-longer-persist-through-death",
+  "pubDate": "Thu, 03 Dec 2026 15:34:53 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56328-dire-maul-tribute-buffs-no-longer-persist-through-death.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796349410,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384076": {
+  "guid": "https://www.wowhead.com/news=384076",
+  "title_en": "Blizzard Clarifies Onyxia Encounter in Latest WoW: Forever Podcast",
+  "title_ru": "Blizzard поясняет встречу с Ониксией в последнем подкасте WoW: Forever",
+  "summary_ru": "В последнем подкасте WoW: Forever разработчики пояснили, что Ониксия НЕ будет 1:1 по сравнению с ее первоначальной встречей в 2004 году в WoW: Forever!\nРанее Blizzard выпустила официальное видео, рассказывающее о рейдах и о том, чего ожидать, и игроки были несколько шокированы, узнав, что встреча с Ониксией будет такой, какой мы ее помнили из Classic. Однако старший гейм-дизайнер Роуэн Райдер дал некоторые разъяснения конкретно по поводу этого видео в сегодняшнем выпуске подкаста.",
+  "link": "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
+  "pubDate": "Thu, 03 Dec 2026 14:47:19 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56320-blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796349414,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384084": {
+  "guid": "https://www.wowhead.com/news=384084",
+  "title_en": "Weekly Lockouts Confirmed for WoW: Forever Raids",
+  "title_ru": "Еженедельные локауты подтверждены для WoW: Forever Raids",
+  "summary_ru": "Blizzard подтвердила, что в рейдах WoW: Forever будет проводиться еженедельный локаут!\nWorld of Warcraft: Forever приглашает искателей приключений отправиться в путешествие по Азероту, где знакомые места таят в себе новые испытания и истории, которые ждут своего открытия. 9 декабря в 23:00 по тихоокеанскому времени игроки 60-го уровня смогут проверить свою подготовку, командную работу и мастерство владения своими классами в трех рейдах: Глубины Кургана, Вершина Хиджала и Логово Ониксии.",
+  "link": "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
+  "pubDate": "Thu, 03 Dec 2026 14:02:58 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56325-weekly-lockouts-confirmed-for-wow-forever-raids.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796349418,
+  "webhook": true
  }
 }
