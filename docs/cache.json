@@ -1869,5 +1869,44 @@
   "engine": "free",
   "added": 1796403065,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384100": {
+  "guid": "https://www.wowhead.com/news=384100",
+  "title_en": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+  "title_ru": "Усиления разбойников и изменения в угрозе танков — предстоящая настройка классов перед запуском WoW: Forever Raid",
+  "summary_ru": "Blizzard опубликовала информацию о предстоящей настройке класса перед запуском рейда WoW: Forever, усилении разбойников и настройке Tank Threat!\nЗа последние пару недель мы стали свидетелями растущего числа игроков WoW: Forever, завершающих свой путь к 60-му уровню. Мы получили много данных о том, как идут дела у классов, а также отзывы непосредственно от игроков, которые соответствуют данным. Мы пришли к выводу, что пора провести настройку класса.",
+  "link": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+  "pubDate": "Fri, 04 Dec 2026 13:39:58 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56343-rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796414390,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384099": {
+  "guid": "https://www.wowhead.com/news=384099",
+  "title_en": "Hunter Nerfed in WoW: Forever Hotfixes",
+  "title_ru": "Охотник ослаблен в WoW: Forever Hotfixes",
+  "summary_ru": "Благодаря новым исправлениям на основных серверах Охотники были ослаблены!\nМногие игроки говорят, что Охотники чувствуют себя подавленными в WoW: Forever, особенно в PvP. Благодаря недавним исправлениям для действующих серверов Охотник был ослаблен!\nУсиление урона от «Одинокого волка» уменьшено до 15% (было 20%).\nУрон от «Чародейского выстрела» уменьшен до 196 (было 280).\nСила атаки Hunter's Mark уменьшена до 90 (было 143) на максимальном ранге.\nУрон от Summon Hawk уменьшен до 81 (было 108), а множитель силы атаки уменьшен до 0,04 (было 0.",
+  "link": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+  "pubDate": "Fri, 04 Dec 2026 13:35:20 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56341-hunter-nerfed-in-wow-forever-hotfixes.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796414400,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384097": {
+  "guid": "https://www.wowhead.com/news=384097",
+  "title_en": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
+  "title_ru": "PTR обновления 12.2, Talebound и подкаст WoW: Forever — еженедельный обзор WoW",
+  "summary_ru": "Blizzard предоставила обзор некоторых самых важных новостей для World of Warcraft за последнюю неделю, включая PTR обновления 12.2, Talebound и подкаст WoW: Forever. \nMidnight: Echoes of the Worldcore уже в прямом эфире! Возвращайтесь в Дорногал, чтобы узнать, что скрывается под Центральным путём, изучите запутанные истории Talebound, где опасность таится на каждой странице, и многое другое. Тогда подключайтесь к подкасту WoW: Forever, поскольку разработчики объявляют проверку готовности к предстоящим рейдам.",
+  "link": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
+  "pubDate": "Fri, 04 Dec 2026 12:21:47 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56339-patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796414404,
+  "webhook": true
  }
 }
