@@ -1856,5 +1856,18 @@
   "engine": "free",
   "added": 1796349418,
   "webhook": true
+ },
+ "https://www.wowhead.com/news=384056": {
+  "guid": "https://www.wowhead.com/news=384056",
+  "title_en": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
+  "title_ru": "Зарыться в Крепость Черной Пасти: новое подземелье в WoW: Forever",
+  "summary_ru": "Крепость Черной Пасти — это новое подземелье, в котором бросают вызов игрокам 55–60 уровней в WoW: Forever. Взгляните на квесты и награды, которые вы найдете внутри!\nРуководство по подземельям Крепости Черной Пасти\nВ нашем путеводителе по подземельям есть все, что вам нужно для прохождения этого подземелья: где его найти, стратегии боссов, примечательный мусор и многое другое. Следите за обновлениями нашего журнала подземелий!\nНовое подземелье: Крепость Черной Пасти\nКрепость Черной Пасти — это подземелье для игроков 55–60 уровней, расположенное в Азшаре.",
+  "link": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+  "pubDate": "Fri, 04 Dec 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56302-burrow-into-blackmaw-hold-new-dungeon-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796403065,
+  "webhook": true
  }
 }
