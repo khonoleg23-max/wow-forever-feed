@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383843": {
-  "guid": "https://www.wowhead.com/news=383843",
-  "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast",
-  "title_ru": "Джокерд рассказывает о секретах и ​​планах World First 60: подкаст The PULL 10",
-  "summary_ru": "Pull 10 — это подкаст WoW Forever, который ведут создатели контента Joardee, rencognito и JurdiJD. На этой неделе к ним присоединился специальный гость Джокерд, один из пяти первых в мире игроков 60-го уровня в Forever!\nГонка за первое место в мире 60: Какова была подготовка и как WoW: Forever ощущается по сравнению с предыдущими классическими играми и другими MMORPG?\nПодпишитесь на канал Pull 10 на YouTube, чтобы получать еженедельные выпуски, следите за ними в Твиттере, подпишитесь на их Patreon, чтобы получать эксклюзивный контент, и обязательно читайте",
-  "link": "https://www.wowhead.com/news=383843/jokerd-talks-secrets-and-plans-behind-world-first-60-the-pull-10-podcast",
-  "pubDate": "Wed, 11 Nov 2026 13:42:15 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56107-jokerd-talks-secrets-and-plans-behind-world-first-60-the-pull-10-podcast.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466409
- },
  "https://www.wowhead.com/news=383835": {
   "guid": "https://www.wowhead.com/news=383835",
   "title_en": "Dual Spec Costs 50 Gold at Level 40 - Unlock Secondary Talent Tree",
@@ -1909,6 +1897,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796458352,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384058": {
+  "guid": "https://www.wowhead.com/news=384058",
+  "title_en": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+  "title_ru": "Откройте для себя Террасу Создателей: новое подземелье в WoW: Forever",
+  "summary_ru": "Терраса Создателей — это новое подземелье, которое бросит вызов игрокам 55–60 уровней в WoW: Forever. Взгляните на квесты и награды, которые вы найдете внутри!\nПутеводитель по подземелью на террасе Создателей\nВ нашем путеводителе по подземельям есть все, что вам нужно для прохождения этого подземелья: где его найти, стратегии боссов, примечательный мусор и многое другое. Следите за обновлениями нашего журнала подземелий!\nНовое подземелье: Терраса Создателей\nТерраса Создателей — это подземелье для игроков 57–60 уровней, расположенное в кратере Ун'Горо.",
+  "link": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+  "pubDate": "Sat, 05 Dec 2026 11:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56358-discover-the-shapers-terrace-new-dungeon-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796495990,
   "webhook": true
  }
 }
