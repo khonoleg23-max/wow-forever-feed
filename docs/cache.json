@@ -1,28 +1,4 @@
 {
- "https://www.wowhead.com/news=383851": {
-  "guid": "https://www.wowhead.com/news=383851",
-  "title_en": "Restoration Druid Change to Wild Growth in WoW: Forever",
-  "title_ru": "Изменение друида восстановления на буйный рост в WoW: Forever",
-  "summary_ru": "Друиды-восстановители сегодня получили изменение в буйном росте в WoW: Forever.\nРуководство для друида по восстановлению\nВ сегодняшнем исправлении друиды-восстановители внесли несколько изменений в «Буйный рост», ключевой талант в их дереве. \nДикий рост\nБольше нельзя использовать во время движения.\nКоэффициент силы заклинания увеличен на 100% до 0,066 (было 0,033).\nНепонятно, почему «Буйный рост» можно было использовать во время движения с запуском WoW: Forever, но это уже не так.",
-  "link": "https://www.wowhead.com/news=383851/restoration-druid-change-to-wild-growth-in-wow-forever",
-  "pubDate": "Wed, 11 Nov 2026 22:14:59 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56112-restoration-druid-change-to-wild-growth-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466405
- },
- "https://www.wowhead.com/news=383848": {
-  "guid": "https://www.wowhead.com/news=383848",
-  "title_en": "Tailoring Bag Cost and Size Changes - WoW: Forever Hotfixes for November 11th, 2026",
-  "title_ru": "Изменения стоимости и размера портняжной сумки — исправления WoW: Forever от 11 ноября 2026 г.",
-  "summary_ru": "Blizzard опубликовала на сегодня исправления, которые изменяют стоимость изготовления и размер сумок для некоторых портняжных сумок, а также отключают восстановление предметов.\nИзготовление некоторых портняжных сумок теперь требует больше ткани, но их можно сделать побольше.\nУрон различных мобов в Речных полянах был уменьшен.\nРазличные изменения классов и исправления ошибок.\nРазличные исправления квестов\nИсправления\n11 ноября 2026 г.\nКлассы\nДруид\n дикий\n Rend and Tear теперь действует на Pounce Bleed.\nОхотник\nИсправлена ошибка, из-за которой Залп активировал срабатывания.",
-  "link": "https://www.wowhead.com/news=383848/tailoring-bag-cost-and-size-changes-wow-forever-hotfixes-for-november-11th-2026",
-  "pubDate": "Wed, 11 Nov 2026 18:52:58 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56111-tailoring-bag-cost-and-size-changes-wow-forever-hotfixes-for-november-11th-2026.png",
-  "professions": true,
-  "engine": "free",
-  "added": 1794466407
- },
  "https://www.wowhead.com/news=383843": {
   "guid": "https://www.wowhead.com/news=383843",
   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast",
@@ -1907,6 +1883,32 @@
   "professions": false,
   "engine": "free",
   "added": 1796414404,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384110": {
+  "guid": "https://www.wowhead.com/news=384110",
+  "title_en": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+  "title_ru": "Ослабление охотников и изменение режима чистки «Черной пасти» — исправления WoW: Forever от 4 декабря",
+  "summary_ru": "Blizzard опубликовала сегодняшние исправления, в том числе ослабление Охотника, сделанное ранее, и небольшое изменение в Крепости Черной Пасти. \nИсправления\n4 декабря 2026 г.\nКлассы\nОхотник\n Комментарий разработчиков: мы уменьшаем урон, наносимый всеми специализациями Охотника. Это также снизит их взрывной потенциал в PvP.\n«Удар страйдера» теперь имеет общее время восстановления с «Прицельным выстрелом» и «Залпом». Подсказка для них будет обновлена ​​в будущем исправлении.\nУрон всех уровней «Чародейского выстрела» уменьшен примерно на 30%.",
+  "link": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+  "pubDate": "Fri, 04 Dec 2026 20:16:01 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56354-hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796458349,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384109": {
+  "guid": "https://www.wowhead.com/news=384109",
+  "title_en": "Blizzard Fixed Game Time Purchasing Issue",
+  "title_ru": "Blizzard исправила проблему с покупкой игрового времени",
+  "summary_ru": "Blizzard сообщила, что решила проблему с покупкой игрового времени в WoW: Forever. \nНесколько часов назад некоторые игроки столкнулись с проблемой при попытке купить игровое время в World of Warcraft: Forever. Проблема приводила к очень длительной задержке между завершением покупки и зачислением игрового времени на учетную запись.\nМы решили проблему и увидели, что у игроков больше нет задержек. Приносим извинения за неудобства.",
+  "link": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
+  "pubDate": "Fri, 04 Dec 2026 20:07:51 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56352-blizzard-fixed-game-time-purchasing-issue.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796458352,
   "webhook": true
  }
 }
