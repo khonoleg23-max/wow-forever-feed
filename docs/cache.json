@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383825": {
-  "guid": "https://www.wowhead.com/news=383825",
-  "title_en": "Explore the Drowned City: New Dungeon in WoW: Forever",
-  "title_ru": "Исследуйте затонувший город: новое подземелье в WoW: Forever",
-  "summary_ru": "Затонувший город — это новое подземелье, которое бросит вызов игрокам 37–42 уровней в WoW: Forever. Взгляните на квесты и награды, которые вы найдете внутри!\nРуководство по подземельям затонувшего города\nВ нашем руководстве по подземельям есть все, что вам нужно для прохождения этого подземелья: где его найти, стратегии боссов, примечательный мусор и многое другое.",
-  "link": "https://www.wowhead.com/news=383825/explore-the-drowned-city-new-dungeon-in-wow-forever",
-  "pubDate": "Wed, 11 Nov 2026 10:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56089-explore-the-drowned-city-new-dungeon-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466412
- },
  "https://www.wowhead.com/news=383829": {
   "guid": "https://www.wowhead.com/news=383829",
   "title_en": "Gelkis or Magram: Which to Pick in WoW: Forever?",
@@ -1911,6 +1899,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796648238,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384115": {
+  "guid": "https://www.wowhead.com/news=384115",
+  "title_en": "How Consumables Stack in WoW: Forever",
+  "title_ru": "Как складываются расходные материалы в WoW: Forever",
+  "summary_ru": "Независимо от того, играете ли вы в World of Warcraft в течение 20 лет или впервые играете в Forever, вас можно простить за то, что поиск расходных материалов — довольно сложная тема для понимания. \nНаше руководство подробно описывает каждый тип расходных материалов и перечисляет все, с чем они сочетаются или не сочетаются. \nРейдовые расходные материалы\nВот шпаргалка, к которой вы можете обратиться, когда готовитесь к рейду (но само руководство содержит гораздо больше деталей).",
+  "link": "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
+  "pubDate": "Mon, 07 Dec 2026 10:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56359-how-consumables-stack-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796662489,
   "webhook": true
  }
 }
