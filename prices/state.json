@@ -1,12 +1,12 @@
 {
- "last_digest": 1796563364,
+ "last_digest": 1796651020,
  "alerts": {
   "Peacebloom": 1795614123,
   "Earthroot": 1795937790,
   "Mageroyal": 1795958642,
   "Kingsblood": 1796201465,
   "Goldthorn": 1796456232,
-  "Sungrass": 1796201465,
+  "Sungrass": 1796651020,
   "Black Lotus": 1796201465,
   "Thorium Ore": 1794554083,
   "Briarthorn": 1796003103,
@@ -14,7 +14,7 @@
   "Bruiseweed": 1796370438,
   "Liferoot": 1796630323,
   "Khadgar's Whisker": 1796630323,
-  "Golden Sansam": 1796201465,
+  "Golden Sansam": 1796651020,
   "Tin Ore": 1795353409,
   "Silverleaf": 1796584562,
   "Dreamfoil": 1796201465,
@@ -23,7 +23,7 @@
   "Soul Dust": 1795786682,
   "Dream Dust": 1794748467,
   "Large Brilliant Shard": 1794842820,
-  "Rugged Leather": 1796563364,
+  "Rugged Leather": 1796651020,
   "Iron Ore": 1796542539,
   "Runecloth": 1796412526,
   "Strange Dust": 1796201465,
@@ -44,5 +44,5 @@
   "Linen Cloth": 1796630323
  },
  "wishes": {},
- "last_auto_digest": 1796563364
+ "last_auto_digest": 1796651020
 }
