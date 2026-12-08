@@ -1,64 +1,4 @@
 {
- "https://www.wowhead.com/news=383831": {
-  "guid": "https://www.wowhead.com/news=383831",
-  "title_en": "Dungeon Experience in WoW: Forever is Now 60% of Classic Era - Blizzard Happy with Dungeon Level Speeds",
-  "title_ru": "Опыт прохождения подземелий в WoW: Forever теперь составляет 60% от классической эпохи — Blizzard довольна скоростью прохождения уровней подземелий",
-  "summary_ru": "Blizzard подтвердила, что опыт прохождения подземелий в WoW: Forever теперь составляет 60% от значений классической эпохи, и что, по их мнению, корректировка работает хорошо. \nМы очень внимательно отслеживали это, и исправление, которое мы установили в воскресенье, 8 ноября, увеличило опыт за убийства в подземельях с 40% значений в классической эпохе до 60% значений в классической эпохе. Впоследствии мы почувствовали, что эта корректировка работает хорошо и обеспечивает скорость прокачки подземелий, соответствующую остальному контенту WoW Forever.",
-  "link": "https://www.wowhead.com/news=383831/dungeon-experience-in-wow-forever-is-now-60-of-classic-era-blizzard-happy-with",
-  "pubDate": "Tue, 10 Nov 2026 15:52:03 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56097-dungeon-experience-in-wow-forever-is-now-60-of-classic-era-blizzard-happy-with.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466424
- },
- "https://www.wowhead.com/news=383828": {
-  "guid": "https://www.wowhead.com/news=383828",
-  "title_en": "Vendor Price Changes on WoW: Forever - Iron Grenade Shuffle Dead",
-  "title_ru": "Изменения цен у торговцев в WoW: Forever — Iron Grenade Shuffle Dead",
-  "summary_ru": "После еженедельного сброса цены многих предметов в WoW: Forever изменились, вероятно, с целью перетасовки продавцов.\nПеретасовка — популярная тактика добычи золота, поскольку она берет дешевые материалы и массово превращает их в более дорогие предметы. Обычно это приводит к прибыли, которая со временем может быстро накапливаться, если игрокам удастся найти ее и воспользоваться ею, потому что по сути это просто добавление золота в экономику. Именно поэтому разработчики обычно быстро их исправляют.",
-  "link": "https://www.wowhead.com/news=383828/vendor-price-changes-on-wow-forever-iron-grenade-shuffle-nerfed",
-  "pubDate": "Tue, 10 Nov 2026 15:05:09 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56094-vendor-price-changes-on-wow-forever-iron-grenade-shuffle-nerfed.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466425
- },
- "https://www.wowhead.com/news=383826": {
-  "guid": "https://www.wowhead.com/news=383826",
-  "title_en": "Warlock and Hunter Class Tuning Now Live in WoW: Forever",
-  "title_ru": "Настройка классов Чернокнижника и Охотника теперь доступна в WoW: Forever",
-  "summary_ru": "Некоторые настройки классов Чернокнижника и Охотника теперь доступны в WoW: Forever. \nНа прошлой неделе Blizzard объявила о предстоящей настройке классов, которая должна начаться сегодня. Хотя еще не все изменения внесены, мы нашли изменение в оружии класса «Шаман-совершенствование», а также некоторые дополнительные изменения для охотников и чернокнижников. \nОхотник\nОхотники получают некоторые изменения маны для двух своих заклинаний. \n«Призыв ястреба» теперь требует фиксированных 11% базовой маны на всех уровнях.\n«Чародейский выстрел» теперь требует фиксированных 11% базовой маны на всех уровнях.",
-  "link": "https://www.wowhead.com/news=383826/warlock-and-hunter-class-tuning-now-live-in-wow-forever",
-  "pubDate": "Tue, 10 Nov 2026 14:16:31 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56093-warlock-and-hunter-class-tuning-now-live-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466426
- },
- "https://www.wowhead.com/news=383824": {
-  "guid": "https://www.wowhead.com/news=383824",
-  "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
-  "title_ru": "Исправление оружия класса «Шаман» в WoW: Forever",
-  "summary_ru": "При еженедельном сбросе оружие класса Шаман «Ярость бури» было исправлено, чтобы изменить скорость атаки и характеристики оружия.\nBlizzard недавно объявила об изменениях классов, которые касаются шаманов-совершенствования, которым требуется слишком много снаряжения с силой заклинаний. Они объявили, что Шаманы Совершенствования захотят собрать снаряжение Силы и Силы атаки для предстоящих изменений классов.",
-  "link": "https://www.wowhead.com/news=383824/enhancement-shaman-class-weapon-hotfixed-on-wow-forever",
-  "pubDate": "Tue, 10 Nov 2026 13:12:35 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56088-enhancement-shaman-class-weapon-hotfixed-on-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466427
- },
- "https://www.wowhead.com/news=383145": {
-  "guid": "https://www.wowhead.com/news=383145",
-  "title_en": "Secret Hunt in WoW: Forever with the Night Watchman's Torch",
-  "title_ru": "Тайная охота в WoW: Forever с факелом Ночного сторожа",
-  "summary_ru": "В WoW: Forever идет охота за секретами, и чтобы вступить в нее, вам нужно найти Факел Ночного сторожа в Сумеречном лесу. \nПоскольку Искатели Секретов идут по следу секрета, который начинается на острове Зефрас, игрокам, желающим помочь или раскрыть секрет самостоятельно, придется поймать факел, который изначально был обнаружен в бета-версии Forever. \nРуководство по факелу Ночного сторожа Секретное руководство Dawn Waker\nВ Сумеречном лесу спрятан убитый страж Ночного дозора.",
-  "link": "https://www.wowhead.com/news=383145/secret-hunt-in-wow-forever-with-the-night-watchmans-torch",
-  "pubDate": "Tue, 10 Nov 2026 10:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/55505-secret-hunt-in-wow-forever-with-the-night-watchmans-torch.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466428
- },
  "https://www.wowhead.com/news=383814": {
   "guid": "https://www.wowhead.com/news=383814",
   "title_en": "Every Quest for Level 20 to 30 Dungeons in WoW: Forever",
@@ -1917,6 +1857,71 @@
   "professions": false,
   "engine": "free",
   "added": 1796709166,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384145": {
+  "guid": "https://www.wowhead.com/news=384145",
+  "title_en": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
+  "title_ru": "Blizzard публикует видео о динамике подземелий: организация вечеринки, советы по выживанию и комментарий к «Системе чести»",
+  "summary_ru": "В новом видеоролике Blizzard о динамике подземелий они обсуждают «Систему чести» добычи и определяют, когда нужен предмет, а когда жадничать на предмет в WoW: Forever. \nОдна из горячих тем сообщества в настоящее время в WoW: Forever касается добычи, а также того, когда нужен предмет, а когда жадничать, особенно когда дело касается BoE.",
+  "link": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
+  "pubDate": "Tue, 08 Dec 2026 13:34:26 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56387-blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot.png",
+  "professions": false,
+  "engine": "free",
+  "added": 1796762928,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384144": {
+  "guid": "https://www.wowhead.com/news=384144",
+  "title_en": "Claim New In-Game Rewards by Viewing Account Stats on Timewalking Battle.net Site",
+  "title_ru": "Получите новые внутриигровые награды, просматривая статистику учетной записи на сайте Timewalking Battle.net",
+  "summary_ru": "Просматривайте статистику своей учетной записи Battle.net для всех игр Blizzard на обновленном сайте Timewalking и получайте внутриигровые награды.\nПросмотрите свою статистику в путешествиях во времени\nЧтобы отпраздновать 30-летие Battle.net, игроки могут зайти на сайт путешествий во времени Blizzard и просмотреть статистику своей учетной записи Battle.net. Игроки могут узнать такую ​​статистику, как:\nЧасы, сыгранные на учетной записи Battle.net во всех играх.\n Самое популярное подземелье эпохального+ режима.\nЛюбимые средства передвижения\nWoW: Forever Boars убит\n... и много статистики из других игр.",
+  "link": "https://www.wowhead.com/news=384144/claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net",
+  "pubDate": "Tue, 08 Dec 2026 13:04:36 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56386-claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796762935,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384140": {
+  "guid": "https://www.wowhead.com/news=384140",
+  "title_en": "Complete All 3 Blackrock Dungeons for New Weekly Gold Quest",
+  "title_ru": "Пройдите все три подземелья Черной горы, чтобы получить новый еженедельный золотой квест.",
+  "summary_ru": "Еженедельный квест этой недели требует от игроков пройти три подземелья Черной горы, чтобы получить шанс получить 100 золотых!\nРуководство UBRS Руководство LBRS Руководство по глубинам Черной горы\nЕженедельный квест на этой неделе — «In Demand — Blackrock Legal Records» — требует от игроков прохождения трех подземелий Черной горы, чтобы получить бонусное золото: \nПоручение Нефариона от генерала Драккисата, последнего босса UBRS.\nЛицензия надзирателя от Повелителя Вирмталака, последнего босса в LBRS.\nСвадебный контракт Бронзобородых от императора Даграна Тауриссана,",
+  "link": "https://www.wowhead.com/news=384140/complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest",
+  "pubDate": "Tue, 08 Dec 2026 10:45:01 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56377-complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796762940,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384139": {
+  "guid": "https://www.wowhead.com/news=384139",
+  "title_en": "WoW: Forever Maintenance Extended - December 8th",
+  "title_ru": "Продление технического обслуживания WoW: Forever — 8 декабря",
+  "summary_ru": "Blizzard продлила техническое обслуживание WoW: Forever в Северной Америке 8 декабря 2026 года. \nТехническое обслуживание NA, которое первоначально планировалось завершить в 8:00 утра по тихоокеанскому времени 8 декабря, теперь продлено еще на час до 9:00 утра по тихоокеанскому времени.",
+  "link": "https://www.wowhead.com/news=384139/wow-forever-maintenance-extended-december-8th",
+  "pubDate": "Tue, 08 Dec 2026 10:04:15 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56376-wow-forever-maintenance-extended-december-8th.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796762945,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=383962": {
+  "guid": "https://www.wowhead.com/news=383962",
+  "title_en": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
+  "title_ru": "Как заработать снаряжение 0.5 уровня в WoW: Forever — готовьтесь к рейду",
+  "summary_ru": "Пока игроки готовятся к завтрашнему рейду, многие готовятся и гоняются за уровнем 0.5 (также известным как «Набор подземелий 2»). Это длинная, дорогая и зачастую сложная цепочка квестов с некоторыми изменениями для Forever — взгляните, что делать и как подготовиться к рейду.\nКак получить уровни 0 и 0,5\nНабор подземелий 1 разграблен (с несколькими частями, которые можно продать). В нашем полном руководстве по приобретению уровней 0 и 0,5 указано место выпадения каждой детали.\nКак только вы это сделаете, вы готовы к набору подземелий 2.",
+  "link": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
+  "pubDate": "Tue, 08 Dec 2026 10:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56212-how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796762948,
   "webhook": true
  }
 }
