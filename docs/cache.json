@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383832": {
-  "guid": "https://www.wowhead.com/news=383832",
-  "title_en": "Blizzard Adding Gold to Many Quests Near Max Level in WoW: Forever",
-  "title_ru": "Blizzard добавляет золото ко многим квестам, близким к максимальному уровню в WoW: Forever",
-  "summary_ru": "Blizzard добавляет золото к большинству квестов выше 48-го уровня, в том числе к тем, за которые раньше золото вообще не вознаграждалось!\nBlizzard теперь подтвердила через Blue Post, что преобразование опыта в золото было удалено в WoW: Forever, и указала причины этого изменения. Тем не менее, они согласны с тем, что это слишком негативно для дохода в золоте около 60-го уровня, поэтому в ближайшие 24 часа они введут дополнительные золотые награды за большинство квестов выше 48-го уровня.",
-  "link": "https://www.wowhead.com/news=383832/blizzard-adding-gold-to-many-quests-near-max-level-in-next-24-hours",
-  "pubDate": "Tue, 10 Nov 2026 15:58:16 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56099-blizzard-adding-gold-to-many-quests-near-max-level-in-next-24-hours.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466423
- },
  "https://www.wowhead.com/news=383831": {
   "guid": "https://www.wowhead.com/news=383831",
   "title_en": "Dungeon Experience in WoW: Forever is Now 60% of Classic Era - Blizzard Happy with Dungeon Level Speeds",
@@ -1916,6 +1904,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796696184,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384135": {
+  "guid": "https://www.wowhead.com/news=384135",
+  "title_en": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
+  "title_ru": "Blizzard раскрывает новую статистику WoW для WoW: Forever, Midnight и MoP Classic",
+  "summary_ru": "Blizzard раскрыла новую статистику World of Warcraft для всех трёх версий игры!\nПолночь\nBlizzard раскрыла новые сумасшедшие статистические данные по дополнению Midnight:\nБыло уничтожено более 68,9 миллиона целей Prey.\nБыло проведено более 3 миллиардов мероприятий по декорированию жилья.\nMidnight собрала более 1,3 миллиона долларов для Habitat for Humanity.\nВау: Навсегда\nBlizzard опубликовала некоторые статистические данные по WoW: Forever:\nСамым покупаемым товаром является Sharp Arrow: более 5,2 миллиарда покупок.",
+  "link": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+  "pubDate": "Mon, 07 Dec 2026 20:37:10 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56370-blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796709166,
   "webhook": true
  }
 }
