@@ -1,52 +1,4 @@
 {
- "https://www.wowhead.com/news=383829": {
-  "guid": "https://www.wowhead.com/news=383829",
-  "title_en": "Gelkis or Magram: Which to Pick in WoW: Forever?",
-  "title_ru": "Гелкис или Маграм: что выбрать в WoW: Forever?",
-  "summary_ru": "Когда вы достигнете Пустоши примерно на 35-м уровне в World of Warcraft: Forever, у вас будет возможность встать на сторону одного из двух конкурирующих кланов: Гелкис или Маграм. Приобретая репутацию у одного, вы теряете ее у другого, поэтому вам придется выбирать осторожно.",
-  "link": "https://www.wowhead.com/news=383829/gelkis-or-magram-which-to-pick-in-wow-forever",
-  "pubDate": "Wed, 11 Nov 2026 09:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56095-gelkis-or-magram-which-to-pick-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466414
- },
- "https://www.wowhead.com/news=383827": {
-  "guid": "https://www.wowhead.com/news=383827",
-  "title_en": "Which Darkmoon Faire Buff Should You Pick in WoW: Forever?",
-  "title_ru": "Какой бафф Ярмарки Новолуния выбрать в WoW: Forever?",
-  "summary_ru": "В WoW: Forever игроки могут получить двухчасовой положительный эффект, который поможет им в прокачке уровня или путешествии по подземельям. Вопрос в том, какой бафф выбрать игрокам?\nОбзор ярмарки Новолуния\nИгроки-ветераны уже должны знать этот ответ, но для новичков в Classic WoW или WoW в целом есть несколько вариантов, и некоторые из них перевешивают другие.",
-  "link": "https://www.wowhead.com/news=383827/which-darkmoon-faire-buff-should-you-pick-in-wow-forever",
-  "pubDate": "Wed, 11 Nov 2026 08:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56090-which-darkmoon-faire-buff-should-you-pick-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466417
- },
- "https://www.wowhead.com/news=383837": {
-  "guid": "https://www.wowhead.com/news=383837",
-  "title_en": "Hunter Pet Nerf and Enhancement Shaman Changes - WoW: Forever Hotfixes for November 10, 2026",
-  "title_ru": "Уменьшение питомцев охотника и изменения шамана улучшений — исправления WoW: Forever от 10 ноября 2026 г.",
-  "summary_ru": "Blizzard опубликовала сегодняшние исправления, в том числе ослабление питомцев для охотников, усиление питомцев для чернокнижников, изменения в шаманах улучшения и многое другое!\nЗдесь вы найдете список исправлений, устраняющих различные проблемы, связанные с World of Warcraft: Forever.\nЭтот список будет обновляться по мере применения дополнительных исправлений.\nИсправления\n 10 ноября 2026 г. \nАукционный Дом\nПри перезапуске области: \n Минимальная сумма депозита изменена на 1 медь (было 1 серебро).",
-  "link": "https://www.wowhead.com/news=383837/hunter-pet-nerf-and-enhancement-shaman-changes-wow-forever-hotfixes-for-november",
-  "pubDate": "Tue, 10 Nov 2026 21:30:15 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56103-hunter-pet-nerf-and-enhancement-shaman-changes-wow-forever-hotfixes-for-november.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466419
- },
- "https://www.wowhead.com/news=383833": {
-  "guid": "https://www.wowhead.com/news=383833",
-  "title_en": "Blizzard Addressing Missing Shaman Totems Due to Monday's Server Issue in WoW: Forever",
-  "title_ru": "Blizzard решает проблему с отсутствующими тотемами шаманов из-за проблемы с сервером в WoW: Forever в понедельник",
-  "summary_ru": "Blizzard исправила проблему с отсутствующими тотемами Шамана из-за проблем с сервером в понедельник. \nВчера, около 13:00 по тихоокеанскому времени, на серверах WoW возникли проблемы, и их пришлось отключить для экстренного обслуживания. За это время игроки сообщили о некоторых проблемах, в том числе об отсутствующих тотемах у шаманов, таких как Тотем Огня. Blizzard устранила эту проблему, и теперь она должна быть восстановлена. \nМы только что внедрили исправление для всех регионов. Шаманы, потерявшие тотем в результате крушения, должны найти его в своей сумке.",
-  "link": "https://www.wowhead.com/news=383833/blizzard-addressing-missing-shaman-totems-due-to-mondays-server-issue-in-wow",
-  "pubDate": "Tue, 10 Nov 2026 19:13:27 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56101-blizzard-addressing-missing-shaman-totems-due-to-mondays-server-issue-in-wow.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466421
- },
  "https://www.wowhead.com/news=383832": {
   "guid": "https://www.wowhead.com/news=383832",
   "title_en": "Blizzard Adding Gold to Many Quests Near Max Level in WoW: Forever",
@@ -1912,6 +1864,58 @@
   "professions": false,
   "engine": "free",
   "added": 1796662489,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384134": {
+  "guid": "https://www.wowhead.com/news=384134",
+  "title_en": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
+  "title_ru": "Исправлены таланты за кадром, настройка классов уже доступна — исправления WoW: Forever от 7 декабря 2026 г.",
+  "summary_ru": "Blizzard опубликовала на сегодня исправления, в том числе исправление ошибки с талантами за кадром, активную настройку класса, создание большего количества канюков в Бесплодных землях и многое другое!\nИсправления\n7 декабря 2026 г.\nКлассы\nИсправлена ошибка, из-за которой некоторые таланты Жреца и Охотника из ранней разработки Forever были непреднамеренно доступны. Очки талантов, потраченные на эти таланты, были возвращены.",
+  "link": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
+  "pubDate": "Mon, 07 Dec 2026 19:23:29 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56369-off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796696167,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384132": {
+  "guid": "https://www.wowhead.com/news=384132",
+  "title_en": "Vendor Price Nerfed on Some End-Game Dungeon Crafting Materials in WoW: Forever",
+  "title_ru": "Снижены цены торговцев на некоторые материалы для крафта подземелий в конце игры в WoW: Forever",
+  "summary_ru": "Благодаря последним исправлениям для WoW: Forever, цены на некоторые материалы для крафта подземелий в конечной игре были снижены.\nМатериалы для крафта подземелий в конце игры\nWoW: Forever добавила 6 новых материалов для крафта в подземелья финальной игры.",
+  "link": "https://www.wowhead.com/news=384132/vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever",
+  "pubDate": "Mon, 07 Dec 2026 16:52:53 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56367-vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever.jpg",
+  "professions": true,
+  "engine": "free",
+  "added": 1796696176,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384127": {
+  "guid": "https://www.wowhead.com/news=384127",
+  "title_en": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+  "title_ru": "Посмотрите WoW: Forever Short Story «Дорога в вечность»",
+  "summary_ru": "Blizzard выпустила новый рассказ WoW: Forever «Дорога в вечность» с участием Дикого короля Блэкторна.\nСреди величественной горы Хиджал харизматичный лидер Блэксорн сплачивает своих последователей обещаниями судьбы, свободы и вечной жизни. По мере того как их вера в его видение растет, растут и вопросы об истинной цене власти и о том, что на самом деле нужно, чтобы стать Диким Королем.\nПрисоединяйтесь к Дикому Королю Блэкторну и прочтите наш последний рассказ «Дорога в вечность».",
+  "link": "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
+  "pubDate": "Mon, 07 Dec 2026 12:05:56 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56363-watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796696180,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384126": {
+  "guid": "https://www.wowhead.com/news=384126",
+  "title_en": "BlizzCon Returns on November 18th and 19th, 2028",
+  "title_ru": "BlizzCon вернется 18 и 19 ноября 2028 г.",
+  "summary_ru": "BlizzCon возвращается 18 и 19 ноября 2028 года!\nВ новом видео на YouTube Blizzard подвела итоги BlizzCon 2026 и объявила, что BlizzCon вернется в ноябре 2028 года.",
+  "link": "https://www.wowhead.com/news=384126/blizzcon-returns-on-november-18th-and-19th-2028",
+  "pubDate": "Mon, 07 Dec 2026 12:01:56 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56362-blizzcon-returns-on-november-18th-and-19th-2028.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796696184,
   "webhook": true
  }
 }
