@@ -1,40 +1,4 @@
 {
- "https://www.wowhead.com/news=383801": {
-  "guid": "https://www.wowhead.com/news=383801",
-  "title_en": "Level Faster with your Cozy Sleeping Bag in WoW: Forever",
-  "title_ru": "Повышайте уровень быстрее с помощью уютного спального мешка в WoW: Forever",
-  "summary_ru": "«Уютный спальный мешок» в World of Warcraft: Forever — это цепочка квестов, в которой вы путешествуете по всему Азероту. Это дает хороший опыт по ходу прохождения, но главное преимущество заключается в том, что на последнем этапе вы получаете Уютный спальный мешок. Некоторые игроки, возможно, были знакомы с этой цепочкой квестов по сезону «Дискавери», но теперь, когда вышел «Навсегда», нет лучшего времени, чтобы взять спальный мешок и устроиться поудобнее.",
-  "link": "https://www.wowhead.com/news=383801/level-faster-with-your-cozy-sleeping-bag-in-wow-forever",
-  "pubDate": "Mon, 09 Nov 2026 09:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56067-level-faster-with-your-cozy-sleeping-bag-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466438
- },
- "https://www.wowhead.com/news=383808": {
-  "guid": "https://www.wowhead.com/news=383808",
-  "title_en": "Blizzard Buffs Dungeon Enemy Experience Gains",
-  "title_ru": "Blizzard усиливает прирост опыта врагов в подземельях",
-  "summary_ru": "Blizzard только что увеличила получаемый опыт от существ из подземелий на целых 50%.\nПосле того, как изменения в подземельях увеличили опыт от квестов в подземельях и ослабили опыт от мобов, многие игроки приняли одноразовую стратегию для подземелий. Игроки чувствовали, что не стоит тратить время на то, чтобы делать это снова, поскольку большая часть опыта была получена от самих квестов. Благодаря этому исправлению вам будет не так сложно снова пройти подземелье, если вашим друзьям понадобится помощь.",
-  "link": "https://www.wowhead.com/news=383808/blizzard-buffs-dungeon-enemy-experience-gains",
-  "pubDate": "Sun, 08 Nov 2026 13:52:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56073-blizzard-buffs-dungeon-enemy-experience-gains.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466439
- },
- "https://www.wowhead.com/news=383792": {
-  "guid": "https://www.wowhead.com/news=383792",
-  "title_en": "Everything About WoW: Forever Raids - Joardee Interview on WoW: Forever",
-  "title_ru": "Все о WoW: Forever Raids — интервью Джоарди о WoW: Forever",
-  "summary_ru": "Джоарди взял интервью у Джоша Гринфилда и Тима Джонса о WoW: Forever и обсудил все о рейдах WoW: Forever!\nПосетите Джоарди на его канале YouTube, Twitch и Twitter.\nНиже мы суммировали ключевые моменты интервью.\nРейдовая философия\nТим Джонс очень рад возможности проводить различные рейды.\nКогда мы возвращаемся в Логово Крыла Тьмы и Огненные Недра, они хотят, чтобы они казались знакомыми, но новыми.\nПо сути, они планируют использовать эти рейды, чтобы отмечать различные моменты времени.",
-  "link": "https://www.wowhead.com/news=383792/everything-about-wow-forever-raids-joardee-interview-on-wow-forever",
-  "pubDate": "Sun, 08 Nov 2026 13:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56060-everything-about-wow-forever-raids-joardee-interview-on-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466441
- },
  "https://www.wowhead.com/news=383802": {
   "guid": "https://www.wowhead.com/news=383802",
   "title_en": "The Darkmoon Faire is Coming To Elwynn Forest First in WoW: Forever",
@@ -1927,6 +1891,45 @@
   "professions": false,
   "engine": "free",
   "added": 1796829312,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384159": {
+  "guid": "https://www.wowhead.com/news=384159",
+  "title_en": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+  "title_ru": "Компендиум Forever Raid: Глубины Кургана, Логово Ониксии и Вершина Хиджала",
+  "summary_ru": "Всего через несколько часов появится первая серия рейдов Forever, а на Wowhead есть все руководства, необходимые для достижения успеха в сражениях с новым контентом, от дропов до стратегий и многого другого!\nПутеводители по логову Ониксии\nЛогово Ониксии — это рейд на 40 игроков в World of Warcraft: Forever, единственный возвращающийся при запуске классический рейд с единственным боссом: самой Ониксией. Для этого рейда требуется цепочка квестов настройки для конкретной фракции, и у нас есть все шаги, необходимые для подготовки к первой неделе.",
+  "link": "https://www.wowhead.com/news=384159/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit",
+  "pubDate": "Wed, 09 Dec 2026 11:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56405-forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796835885,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384157": {
+  "guid": "https://www.wowhead.com/news=384157",
+  "title_en": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
+  "title_ru": "Игроки теперь могут снимать шкуры с мобов выше 60-го уровня в WoW: Forever",
+  "summary_ru": "Игроки теперь могут снимать шкуры с мобов выше 60-го уровня в WoW: Forever, включая Зверя в Верхней части Пика Черной горы. \nОбзор скининга\nРуководство UBRS: Руководство по логову Ониксии\nЗа исключением существ низкого уровня, чтобы снять шкуру с моба, игроки должны иметь навык снятия шкур, равный 5-кратному уровню существа: навык 200 для существа 40-го уровня, навык 300 для существа 60-го уровня и так далее. В подземельях конечной игры, таких как Верхний пик Черной горы (UBRS), некоторые существа, снимаемые скинами, имеют уровни 61 и 62.",
+  "link": "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+  "pubDate": "Wed, 09 Dec 2026 10:30:05 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56408-players-can-now-skin-mobs-above-level-60-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796835893,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384158": {
+  "guid": "https://www.wowhead.com/news=384158",
+  "title_en": "Darkmoon Decks Become Available Today Before Raids Open",
+  "title_ru": "Колоды Новолуния станут доступны сегодня, до открытия рейдов",
+  "summary_ru": "Blizzard объявила, что колоды Новолуния будут доступны до открытия сегодняшних рейдов!\nЯрмарка Новолуния в настоящее время находится за пределами Громового Утеса в Мулгоре, поэтому игрокам Альянса придется немало потрудиться, чтобы добраться до нее.\nПредполагается, что колоды можно будет использовать после прекращения рейдов, верно?\nМы дважды проверили это, и оно должно стать активным и доступным завтра, примерно за два часа до начала рейдов.",
+  "link": "https://www.wowhead.com/news=384158/darkmoon-decks-become-available-today-before-raids-open",
+  "pubDate": "Wed, 09 Dec 2026 09:40:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56407-darkmoon-decks-become-available-today-before-raids-open.png",
+  "professions": false,
+  "engine": "free",
+  "added": 1796835899,
   "webhook": true
  }
 }
