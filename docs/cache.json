@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383802": {
-  "guid": "https://www.wowhead.com/news=383802",
-  "title_en": "The Darkmoon Faire is Coming To Elwynn Forest First in WoW: Forever",
-  "title_ru": "Ярмарка Новолуния сначала пройдет в Элвиннском лесу в WoW: Forever",
-  "summary_ru": "Знаменитое событие «Ярмарка Новолуния» впервые в WoW Forever пройдет в Элвиннском лесу, что даст Альянсу первое преимущество на своем поле.\nИгроки в Элвинне могут видеть, как проводится ярмарка, а внутриигровой календарь сообщает всем игрокам, что ярмарка будет активна в понедельник и продлится одну неделю.",
-  "link": "https://www.wowhead.com/news=383802/the-darkmoon-faire-is-coming-to-elwynn-forest-first-in-wow-forever",
-  "pubDate": "Sun, 08 Nov 2026 09:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56068-the-darkmoon-faire-is-coming-to-elwynn-forest-first-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466443
- },
  "https://www.wowhead.com/news=383805": {
   "guid": "https://www.wowhead.com/news=383805",
   "title_en": "Layering Issues in Thousand Needles Harpy Cave Result in Quest Competition Issues",
@@ -1930,6 +1918,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796835899,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384166": {
+  "guid": "https://www.wowhead.com/news=384166",
+  "title_en": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
+  "title_ru": "Мировые усиления применяются во всех столицах — исправления WoW: Forever от 9 декабря 2026 г.",
+  "summary_ru": "Все столицы теперь будут применять мировые усиления вместо низкоуровневых зон квестов, таких как Степи.\nЗдесь вы найдете список исправлений, устраняющих различные проблемы, связанные с World of Warcraft: Forever.\nЭтот список будет обновляться по мере применения дополнительных исправлений.\nИсправления\n 9 декабря 2026 г. \nПодземелья\nСтратхольм\n Премиум-табак Гримм теперь должен постоянно порождать Эзру Гримма.\nВеликий крестоносец Датрохан теперь всегда должен трансформироваться, когда его здоровье достигает 40%.",
+  "link": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
+  "pubDate": "Wed, 09 Dec 2026 16:00:39 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56413-world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796860681,
   "webhook": true
  }
 }
