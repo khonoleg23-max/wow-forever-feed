@@ -1,64 +1,4 @@
 {
- "https://www.wowhead.com/news=383814": {
-  "guid": "https://www.wowhead.com/news=383814",
-  "title_en": "Every Quest for Level 20 to 30 Dungeons in WoW: Forever",
-  "title_ru": "Все квесты в подземельях 20–30 уровней в WoW: Forever",
-  "summary_ru": "Вот все квесты для подземелий 20–30 уровней, которые помогут вам быстрее прокачать уровень в WoW: Forever!\nКаждое место квеста в подземельях\nНесмотря на то, что опыт за убийства в подземельях был увеличен на 50%, убийства мобов по-прежнему дают примерно на 40% меньше опыта, чем в Era. Таким образом, квесты в подземельях по-прежнему очень важны, когда вы хотите пройти подземелья для максимального получения опыта.",
-  "link": "https://www.wowhead.com/news=383814/every-quest-for-level-20-to-30-dungeons-in-wow-forever",
-  "pubDate": "Tue, 10 Nov 2026 09:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56076-every-quest-for-level-20-to-30-dungeons-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466431
- },
- "https://www.wowhead.com/news=383813": {
-  "guid": "https://www.wowhead.com/news=383813",
-  "title_en": "New \"Dawn Waker\" Secret Found in WoW: Forever",
-  "title_ru": "В WoW: Forever найден новый секрет «Dawn Waker»",
-  "summary_ru": "Новая обширная секретная цепочка, получившая название «Секрет рассветного пробуждения», была обнаружена в WoW: Forever благодаря Secret Finding Discord!\nОбзорное руководство Dawn Waker WoW Forever\nИгроки из сообщества Secret Finding Discord помогли нам составить подробное руководство о том, что мы знаем на данный момент об этой невероятно обширной секретной цепочке, которая начинается на острове Зефрас, требует Факела Ночного сторожа из Сумеречного леса и переносит игроков по всей карте! Хотя текущая награда за конец неизвестна.",
-  "link": "https://www.wowhead.com/news=383813/new-dawn-waker-secret-found-in-wow-forever",
-  "pubDate": "Tue, 10 Nov 2026 08:00:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56078-new-dawn-waker-secret-found-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466432
- },
- "https://www.wowhead.com/news=383819": {
-  "guid": "https://www.wowhead.com/news=383819",
-  "title_en": "Drowned City Nerfs & Reduced Population in Zones - WoW: Forever Hotfixes for November 9th",
-  "title_ru": "Ослабление затопленных городов и сокращение населения в зонах — исправления WoW: Forever от 9 ноября",
-  "summary_ru": "Blizzard опубликовала на сегодня исправления, которые включают в себя множество исправлений классовых ошибок, ослабление Затонувшего города и сокращение населения в зонах со значительным населением. \nИсправления\n9 ноября 2026 г.\nКлассы\nДруид\n В диспетчере перезарядки больше не отображается «Берсерк», и теперь корректно отображается «Растерзание» при изучении.\n«Идол свирепости» больше не указывает «Увечье» как способность, которую он игнорирует.\nдикий\n Исправлена ошибка, из-за которой навык «Свирепый рывок (Кошка)» не сразу вводил друида в бой.",
-  "link": "https://www.wowhead.com/news=383819/drowned-city-nerfs-and-reduced-population-in-zones-wow-forever-hotfixes-for",
-  "pubDate": "Mon, 09 Nov 2026 22:30:43 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56084-drowned-city-nerfs-and-reduced-population-in-zones-wow-forever-hotfixes-for.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466433
- },
- "https://www.wowhead.com/news=383817": {
-  "guid": "https://www.wowhead.com/news=383817",
-  "title_en": "Blizzard Made Character Creation on Higher Population Faction Increasingly Difficult",
-  "title_ru": "Blizzard усложнила создание персонажей для фракций с более высоким населением",
-  "summary_ru": "Чтобы поддерживать баланс фракций на PvP-серверах, Blizzard скорректировала свою систему создания персонажей, и создавать персонажа в более густонаселенной фракции становится все труднее.\nBlizzard хочет поддерживать баланс фракций как можно ближе к 50/50 в PvP-областях и усложняет создание персонажей для более густонаселенных фракций. Хотя в худшем случае миры разделяются 55/45, они хотят, чтобы они были ближе.",
-  "link": "https://www.wowhead.com/news=383817/blizzard-made-character-creation-on-higher-population-faction-increasingly",
-  "pubDate": "Mon, 09 Nov 2026 20:08:11 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56081-blizzard-made-character-creation-on-higher-population-faction-increasingly.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466434
- },
- "https://www.wowhead.com/news=383815": {
-  "guid": "https://www.wowhead.com/news=383815",
-  "title_en": "Blizzard Taking Down WoW: Forever Servers Shortly",
-  "title_ru": "Blizzard в ближайшее время закроет серверы WoW: Forever",
-  "summary_ru": "Blizzard объявила в сообщениях внутриигрового сервера, что они ненадолго отключают серверы WoW: Forever.\nСогласно сообщениям внутриигрового сервера, серверы WoW: Forever временно отключаются. \nИзвините, нам придется ненадолго отключить серверы. Несколько озорных мурлоков вторглись в серверную и отказываются прекращать мррглглгл.",
-  "link": "https://www.wowhead.com/news=383815/blizzard-taking-down-wow-forever-servers-shortly",
-  "pubDate": "Mon, 09 Nov 2026 15:55:05 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56077-blizzard-taking-down-wow-forever-servers-shortly.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466436
- },
  "https://www.wowhead.com/news=383801": {
   "guid": "https://www.wowhead.com/news=383801",
   "title_en": "Level Faster with your Cozy Sleeping Bag in WoW: Forever",
@@ -1922,6 +1862,71 @@
   "professions": false,
   "engine": "free",
   "added": 1796762948,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=383183": {
+  "guid": "https://www.wowhead.com/news=383183",
+  "title_en": "Where Will the Story Go Next in WoW: Forever?",
+  "title_ru": "Куда пойдет история в WoW: Forever?",
+  "summary_ru": "WoW: История Forever отличается от истории розничного WoW, предлагая совершенно новую шкалу возможностей. В какие новые и переосмысленные зоны Форевер может перенести нас в будущем, теперь, когда рейды почти открыты?\nХотя Forever все еще является новой игрой, выпущенной всего около месяца назад, название игры вполне соответствует тому, чего нам следует ожидать в будущем: постоянный поток нового контента, действие которого происходит в классическую эпоху WoW.",
+  "link": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+  "pubDate": "Wed, 09 Dec 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56255-where-will-the-story-go-next-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796829245,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384155": {
+  "guid": "https://www.wowhead.com/news=384155",
+  "title_en": "Stormshroud Pants Now Available in WoW: Forever",
+  "title_ru": "Штаны Штормового Савана теперь доступны в WoW: Forever",
+  "summary_ru": "После более чем месяца поиска выкройка штанов Грозового покрова случайно появилась у оригинальных продавцов классической версии.\nШтаны Stormshroud — одни из лучших предрейдовых штанов для разбойников и, возможно, Feral Druids. Бонус комплекта Stormshroud Armor также имеет мощный набор из 4 предметов, который очень хорош для энергетических классов. \nТри из четырех выкроек можно получить из редких предметов, а четвертый — выкройка: штаны грозового покрова.",
+  "link": "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
+  "pubDate": "Tue, 08 Dec 2026 22:10:38 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56403-stormshroud-pants-now-available-in-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796829268,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384156": {
+  "guid": "https://www.wowhead.com/news=384156",
+  "title_en": "Massive Crafting Cost Nerfs in WoW: Forever",
+  "title_ru": "Массовое снижение стоимости крафта в WoW: Forever",
+  "summary_ru": "В последних исправлениях для действующих серверов стоимость изготовления более 150 рецептов была снижена.\nКоличество реагентных слитков тяжелого тория уменьшено с 24 до 16.\n Количество реагентных слитков тяжелого тория уменьшено с 16 до 10.\n Количество реагентных слитков тяжелого тория уменьшено с 20 до 12.\n Количество реагентных сфер воды уменьшено с 4 до 2.\n Количество реагентных мифриловых слитков уменьшено с 20 до 12.\nКоличество реагентных сфер воды уменьшено с 8 до 4.\n Количество реагентных сфер воды уменьшено с 6 до 3.",
+  "link": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
+  "pubDate": "Tue, 08 Dec 2026 20:53:23 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56402-massive-crafting-cost-nerfs-in-wow-forever.jpg",
+  "professions": true,
+  "engine": "free",
+  "added": 1796829272,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384153": {
+  "guid": "https://www.wowhead.com/news=384153",
+  "title_en": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
+  "title_ru": "Усиление здоровья питомцев и изменения в предписаниях — WoW: Forever Hotfixes от 8 декабря 2026 г.",
+  "summary_ru": "Blizzard опубликовала сегодняшние исправления, включающие усиление здоровья питомцев и изменения в предписаниях в WoW: Forever. \nЗдоровье питомца и различные источники исцеления (включая камни здоровья) были усилены, чтобы компенсировать изменения выносливости.\nРепутация по «Заказам мастера» увеличена.\nЗадания мастера — это одноразовые задания.\n8 декабря 2026 г.\nКлассы\nОхотник\n Исправлена ошибка, из-за которой питомцы Охотника не получали нужное количество ударов от своего хозяина.",
+  "link": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
+  "pubDate": "Tue, 08 Dec 2026 19:13:08 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56398-buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796829298,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384148": {
+  "guid": "https://www.wowhead.com/news=384148",
+  "title_en": "Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over",
+  "title_ru": "Фиолетовая игрушка у костра удалена из игроков — празднование запуска WoW: Forever завершено",
+  "summary_ru": "Благодаря сегодняшнему еженедельному сбросу попрощайтесь с игрушкой «Мешочек фиолетовой пыли» и фиолетовыми кострами.\nМешочек фиолетовой пыли — игрушка, которую выдавали во время трансляции Legendary Crafting и в качестве обычного подарка на Twitch Drop после запуска WoW: Forever. Эта мощная игрушка превращала любой костер в фиолетовый, удваивая продолжительность действия положительных эффектов от костра. Это может быть очень полезно при прокачке, так как на 8% больше характеристик от Fish Bowl и различных других баффов можно улучшить ваш уровень.",
+  "link": "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over",
+  "pubDate": "Tue, 08 Dec 2026 16:30:41 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56391-purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796829312,
   "webhook": true
  }
 }
