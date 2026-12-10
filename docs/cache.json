@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383797": {
-  "guid": "https://www.wowhead.com/news=383797",
-  "title_en": "World First Level 60s in WoW: Forever in Less Than Three Days",
-  "title_ru": "Первые в мире 60-е уровни в WoW: Forever менее чем за три дня",
-  "summary_ru": "Первый в мире 60-й уровень был получен в WoW: Forever группой из пяти игроков, получивших уровень одновременно. Поздравляем!\nСпустя почти 52 часа в WoW: Forever был получен первый в мире 60-й уровень. Поздравляем следующих персонажей с таким быстрым повышением уровня!\nДжокерд Прайм\nСкорость горения\nОблачные колокола\nЛмгд Ммр\nВиточие Гофаст\nЭта команда из 5 человек работала вместе, чтобы собрать огромное количество мобов, а затем уничтожить их по площади для эффективного получения опыта.",
-  "link": "https://www.wowhead.com/news=383797/world-first-level-60s-in-wow-forever-in-less-than-three-days",
-  "pubDate": "Fri, 06 Nov 2026 21:11:19 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56064-world-first-level-60s-in-wow-forever-in-less-than-three-days.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466452
- },
  "https://www.wowhead.com/news=383794": {
   "guid": "https://www.wowhead.com/news=383794",
   "title_en": "Many Class, Dungeon and Quest Fixes - WoW: Forever Hotfixes for November 6th",
@@ -1936,6 +1924,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796879731,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384176": {
+  "guid": "https://www.wowhead.com/news=384176",
+  "title_en": "Emergency Realm Maintenance Tonight for WoW: Forever",
+  "title_ru": "Экстренное обслуживание мира сегодня вечером для WoW: Forever",
+  "summary_ru": "Сегодня вечером Blizzard объявила об экстренном техническом обслуживании мира WoW: Forever, чтобы исправить критическую проблему. \nВ сообщениях внутриигрового сервера Blizzard объявила о перезапуске игрового мира для решения «критической проблемы».\nДобрый вечер, нам нужно перезапустить миры сегодня вечером, чтобы решить критическую проблему. Перезапуск запланирован на 2 часа ночи по восточному времени и 23:00 по тихоокеанскому времени. Время простоя будет недолгим, и после этого игровые миры быстро вернутся в сеть.",
+  "link": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+  "pubDate": "Wed, 09 Dec 2026 23:45:05 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56423-emergency-realm-maintenance-tonight-for-wow-forever.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796902305,
   "webhook": true
  }
 }
