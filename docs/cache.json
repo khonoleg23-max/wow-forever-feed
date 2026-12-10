@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383782": {
-  "guid": "https://www.wowhead.com/news=383782",
-  "title_en": "Major QoL Update to Popular Alliance Quest in WoW: Forever",
-  "title_ru": "Крупное обновление качества жизни популярного квеста альянса в WoW: Forever",
-  "summary_ru": "В WoW: Forever культовый квест Альянса «Атака!» получил несколько серьезных обновлений, которые позволяют игрокам выполнять его с гораздо меньшим разочарованием и временем простоя.\nДо WoW: Forever игроки, начинающие этот квест, автоматически запускали событие, и только игроки, находящиеся поблизости в группе этого человека, могли принять квест вместе с ними.",
-  "link": "https://www.wowhead.com/news=383782/major-qol-update-to-popular-alliance-quest-in-wow-forever",
-  "pubDate": "Fri, 06 Nov 2026 11:30:00 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56049-major-qol-update-to-popular-alliance-quest-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466466
- },
  "https://www.wowhead.com/news=383772": {
   "guid": "https://www.wowhead.com/news=383772",
   "title_en": "New Battle.net Icons for WoW: Forever",
@@ -1944,6 +1932,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796942709,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384190": {
+  "guid": "https://www.wowhead.com/news=384190",
+  "title_en": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+  "title_ru": "Массивное ослабление рейдов WoW: Forever в Глубинах кургана и Вершине Хиджала — 25% урона в ближнем бою по всем направлениям",
+  "summary_ru": "Blizzard внесла масштабные ослабления в новые рейды WoW: Forever, уменьшив здоровье и урон многих врагов в рейдах. \nВчера было потрясающе открыть «Глубины кургана», «Вершину Хиджала» и «Логово Ониксии» и увидеть, как много игроков делают все возможное в новых сражениях. Мы очень внимательно следили за происходящим и потратили последние 24 часа на разработку тонких настроек для нескольких боссов, которые в этом нуждаются больше всего.",
+  "link": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+  "pubDate": "Thu, 10 Dec 2026 17:22:52 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56437-massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796947175,
   "webhook": true
  }
 }
