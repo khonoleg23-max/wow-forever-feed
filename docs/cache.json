@@ -1,16 +1,4 @@
 {
- "https://www.wowhead.com/news=383794": {
-  "guid": "https://www.wowhead.com/news=383794",
-  "title_en": "Many Class, Dungeon and Quest Fixes - WoW: Forever Hotfixes for November 6th",
-  "title_ru": "Множество исправлений классов, подземелий и квестов — исправления WoW: Forever от 6 ноября",
-  "summary_ru": "Blizzard опубликовала сегодняшние исправления для WoW: Forever, которые включают в себя множество исправлений классов, подземелий и квестов!\nЗдоровье Чернокнижника Бездны увеличено!\n«Чародейская вспышка» мага теперь корректно длится 18 секунд.\nМенеджер перезарядки показывает правильную продолжительность заклинаний CC.\nПортал подземелья «Затонувший город» теперь работает как положено.\nДух Зейтара теперь появляется после победы над принцессой Терадрас в Мародоне.\nРазличные улучшения и исправления квестов.",
-  "link": "https://www.wowhead.com/news=383794/many-class-dungeon-and-quest-fixes-wow-forever-hotfixes-for-november-6th",
-  "pubDate": "Fri, 06 Nov 2026 19:07:50 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56061-many-class-dungeon-and-quest-fixes-wow-forever-hotfixes-for-november-6th.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794466454
- },
  "https://www.wowhead.com/news=383790": {
   "guid": "https://www.wowhead.com/news=383790",
   "title_en": "Upcoming Pet Changes in WoW: Forever - Upcoming Class Tuning for November 10th",
@@ -1937,6 +1925,19 @@
   "professions": false,
   "engine": "free",
   "added": 1796902305,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384160": {
+  "guid": "https://www.wowhead.com/news=384160",
+  "title_en": "Find a Crafter with Wowhead's New Tool",
+  "title_ru": "Найдите мастера с помощью нового инструмента Wowhead",
+  "summary_ru": "Подготовка к рейду означает поиск множества созданных вещей: расходных материалов, чар, возможно, одного или двух предметов снаряжения. Когда никто из вашего списка друзей или в вашей гильдии не может сделать то, что вам нужно, вы застреваете в сообщении в торговом чате и надеетесь, что кто-нибудь ответит. Новый инструмент Wowhead «Найти мастера» поможет в этом! Найдите рецепт и посмотрите, кто из персонажей его знает, начиная с самого последнего онлайн-рецепта.",
+  "link": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool",
+  "pubDate": "Thu, 10 Dec 2026 08:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56406-find-a-crafter-with-wowheads-new-tool.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1796915931,
   "webhook": true
  }
 }
