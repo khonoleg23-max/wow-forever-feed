@@ -217,8 +217,10 @@ def main() -> int:
     items = parse_source(fetch(SOURCE_URL))
     print(f"Source items: {len(items)}")
 
+    # всё идёт в один канал #вести-штормграда: туда ведёт вебхук NEWS, а если его нет — GUIDES
+    news = (os.environ.get("DISCORD_WEBHOOK_NEWS") or os.environ.get("DISCORD_WEBHOOK_GUIDES") or "").strip()
     hooks = {
-        name: os.environ.get(f"DISCORD_WEBHOOK_{name.upper()}", "").strip()
+        name: news or os.environ.get(f"DISCORD_WEBHOOK_{name.upper()}", "").strip()
         for name in ("guides", "professions", "addons")
     }
 

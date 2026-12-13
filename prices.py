@@ -5,7 +5,8 @@
   * раз в день (в 13:17 UTC = 18:17 по Алматы) присылает в Discord сводку изменений за сутки и неделю;
   * сразу присылает тревогу, если цена резко сдвинулась относительно вчерашней.
 
-Сообщения уходят в канал профессий через вебхук DISCORD_WEBHOOK_PROFESSIONS (тихо, без пушей).
+Сводка, скачки цен и список желаний уходят в канал новостей (DISCORD_WEBHOOK_NEWS, иначе DISCORD_WEBHOOK_GUIDES),
+отчёты по профессиям — в их ветки (DISCORD_WEBHOOK_PROFESSIONS). Всё тихо, без пушей.
 Отчёты по профессиям (выгода крафта + цены материалов) уходят в ветки канала: список веток
 и профессий для ежедневной рассылки — в prices/config.json, рецепты — prices/recipes.json.
 TheWoWDB разрешает личное некоммерческое использование; аукцион снимается по категориям с паузами.
@@ -401,7 +402,8 @@ def main() -> int:
 
     HISTORY.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
-    hook = os.environ.get("DISCORD_WEBHOOK_PROFESSIONS", "").strip()
+    prof_hook = os.environ.get("DISCORD_WEBHOOK_PROFESSIONS", "").strip()  # ветки профессий
+    hook = (os.environ.get("DISCORD_WEBHOOK_NEWS") or os.environ.get("DISCORD_WEBHOOK_GUIDES") or "").strip() or prof_hook  # всё остальное
 
     # ---- тревоги о резких скачках ----
     alerts = []
@@ -508,12 +510,12 @@ def main() -> int:
         todo = [p for p in config.get("daily", []) if p in PROFESSIONS]
     else:
         todo = []
-    if hook and todo:
+    if prof_hook and todo:
         recipes, names = load_recipes()
         for prof in todo:
             thread = config.get("threads", {}).get(prof)
             for embed in profession_report(prof, recipes, names, ah):
-                post(hook, embed, thread)
+                post(prof_hook, embed, thread)
 
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), "utf-8")
     print(f"snapshot: {len(snapshot)} items, alerts: {len(alerts)}")

@@ -44,6 +44,8 @@ jobs:
           python-version: "3.12"
       - name: Snapshot prices
         env:
+          DISCORD_WEBHOOK_NEWS: ${{ secrets.DISCORD_WEBHOOK_NEWS }}
+          DISCORD_WEBHOOK_GUIDES: ${{ secrets.DISCORD_WEBHOOK_GUIDES }}
           DISCORD_WEBHOOK_PROFESSIONS: ${{ secrets.DISCORD_WEBHOOK_PROFESSIONS }}
           FORCE_DIGEST: ${{ inputs.digest && '1' || '0' }}
           PROFESSION: ${{ inputs.profession }}

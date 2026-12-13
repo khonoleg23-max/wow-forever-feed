@@ -14,5 +14,6 @@ jobs:
           python-version: "3.12"
       - name: Post leveling guide to the Dalaran library
         env:
+          DISCORD_WEBHOOK_NEWS: ${{ secrets.DISCORD_WEBHOOK_NEWS }}
           DISCORD_WEBHOOK_GUIDES: ${{ secrets.DISCORD_WEBHOOK_GUIDES }}
         run: python leveling.py post

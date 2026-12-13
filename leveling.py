@@ -3,7 +3,7 @@
 Источник: гайды Wowhead по Forever (обзор зон, подземелий, Riverglades, маунтов, кемпинга),
 плюс классический маршрут Альянса для старых зон. Новые зоны/подземелья Forever помечены ✨.
 
-  python leveling.py post      — выложить гайд в библиотеку (DISCORD_WEBHOOK_GUIDES)
+  python leveling.py post      — выложить гайд в канал новостей (DISCORD_WEBHOOK_NEWS, иначе DISCORD_WEBHOOK_GUIDES)
   python leveling.py yagpdb    — собрать шаблон команды для бота YAGPDB (yagpdb/kadgar_level.gotmpl)
   python leveling.py 23        — показать, что Кадгар ответит на 23 уровень (проверка)
 """
@@ -135,7 +135,7 @@ def embed_for(b, level=None) -> dict:
 
 def post() -> int:
     from discord_full import _send
-    hook = os.environ.get("DISCORD_WEBHOOK_GUIDES", "").strip()
+    hook = (os.environ.get("DISCORD_WEBHOOK_NEWS") or os.environ.get("DISCORD_WEBHOOK_GUIDES") or "").strip()
     intro = {
         "author": AUTHOR,
         "title": "📜 Путь героя Альянса: прокачка 1–60 в WoW Forever",
