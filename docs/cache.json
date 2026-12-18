@@ -1,30 +1,4 @@
 {
- "https://www.wowhead.com/news=383912": {
-  "guid": "https://www.wowhead.com/news=383912",
-  "title_en": "WoW: Forever Continuing to Break Records With Over 15 Million Characters Created",
-  "title_ru": "WoW: Forever продолжает бить рекорды, создав более 15 миллионов персонажей",
-  "summary_ru": "WoW: Forever продолжает бить рекорды: создано более 15 миллионов персонажей и выполнено почти 1,5 миллиарда квестов.\nВ X (Twitter) Blizzard опубликовала новую статистику за первые две недели запуска WoW: Forever.",
-  "link": "https://www.wowhead.com/news=383912/wow-forever-continuing-to-break-records-with-over-15-million-characters-created",
-  "pubDate": "Tue, 17 Nov 2026 18:04:50 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56170-wow-forever-continuing-to-break-records-with-over-15-million-characters-created.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1794994151,
-  "webhook": true
- },
- "https://www.wowhead.com/news=383918": {
-  "guid": "https://www.wowhead.com/news=383918",
-  "title_en": "WoW: Forever PvP Overview Video - Honor Rewards & Battlegrounds",
-  "title_ru": "Обзорное видео WoW: Forever PvP — награды чести и поля боя",
-  "summary_ru": "Blizzard выпустила видеоролик, рассказывающий о PvP-системе WoW: Forever, в котором рассказывается о наградах за честь, наградах за ранги и полях сражений!\nWoW: Руководство по PvP Forever\nВ этом видео вы познакомитесь со всем, что касается PvP-системы WoW: Forever:\nОчки чести больше не определяют ваш ранг.\nОчки рейтинга зарабатываются с помощью ежедневных и еженедельных источников, еженедельных полей сражений, квестов нового сезона и определенных мировых PvP-событий (Гурубаши), что делает восхождение по рейтингу более разнообразным и предсказуемым.",
-  "link": "https://www.wowhead.com/news=383918/wow-forever-pvp-overview-video-honor-rewards-and-battlegrounds",
-  "pubDate": "Wed, 18 Nov 2026 12:03:36 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56174-wow-forever-pvp-overview-video-honor-rewards-and-battlegrounds.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1795027342,
-  "webhook": true
- },
  "https://www.wowhead.com/news=383917": {
   "guid": "https://www.wowhead.com/news=383917",
   "title_en": "Auction House Minimum Deposit Reduced to 1 Copper in WoW: Forever",
@@ -1947,6 +1921,32 @@
   "professions": true,
   "engine": "free",
   "added": 1797551120,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384290": {
+  "guid": "https://www.wowhead.com/news=384290",
+  "title_en": "More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th",
+  "title_ru": "Еще больше зелий маны и изменений в травничестве — WoW: Forever Hotfixs от 17 декабря",
+  "summary_ru": "Blizzard анонсировала сегодняшние исправления, в том числе дополнительные зелья маны и изменения в травничестве!\n17 декабря 2026 г.\nКемпинг\nИсправлена ошибка, из-за которой способности «Вождь стаи» и «Аура лунного совуха» суммировались с усилением кемпингового стула.\nКлассы\nМаг\n Тайный\n «Чародейский гнев» теперь правильно использует расовую способность гномов «Эврика»! и талант «Тайная тонкость».\n«Контрзаклинание» теперь корректно получает пользу от таланта «Тайная тайна».",
+  "link": "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
+  "pubDate": "Thu, 17 Dec 2026 19:18:20 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56533-more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th.jpg",
+  "professions": true,
+  "engine": "free",
+  "added": 1797565245,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384289": {
+  "guid": "https://www.wowhead.com/news=384289",
+  "title_en": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
+  "title_ru": "Массивные улучшения травничества в WoW: Forever — Черный лотос из случайных цветов",
+  "summary_ru": "Травничество только что получило значительное усиление в WoW: Forever, поскольку Черный лотос выпадает из случайных цветов, а узлы дают больше трав!\nПо словам Кесслайва, Травничество получило значительное усиление в исправлении:\nИз узлов травничества теперь выпадает 4–6 трав (было 1–3).\nЧерный лотос можно найти на случайных цветах.\nЭто значительно увеличит количество трав на рынке, что должно снизить цены на расходные материалы.",
+  "link": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
+  "pubDate": "Thu, 17 Dec 2026 18:56:23 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56531-massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers.jpg",
+  "professions": true,
+  "engine": "free",
+  "added": 1797565254,
   "webhook": true
  }
 }
