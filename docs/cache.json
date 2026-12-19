@@ -1,30 +1,4 @@
 {
- "https://www.wowhead.com/news=383926": {
-  "guid": "https://www.wowhead.com/news=383926",
-  "title_en": "WoW: Forever Podcast Episode 8: Classes, Itemization, and BiS",
-  "title_ru": "Подкаст WoW: Forever. Эпизод 8: Классы, классификация и BiS",
-  "summary_ru": "Вышел последний выпуск подкаста WoW: Forever, и на этой неделе он посвящен классам, предметам, BiS и многому другому!\nВ этом подкасте есть обсуждения силы заклинаний на экипировке, PvP с взрывным уроном и разделы, посвященные обсуждению каждого класса. Этот подкаст полон информации для всех. Учитывая, что на следующей неделе в США День Благодарения, мы не можем ожидать еще одного эпизода, но после этого мы посмотрим эпизод, посвященный рейдам.",
-  "link": "https://www.wowhead.com/news=383926/wow-forever-podcast-episode-8-classes-itemization-and-bis",
-  "pubDate": "Thu, 19 Nov 2026 11:24:03 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56180-wow-forever-podcast-episode-8-classes-itemization-and-bis.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1795112340,
-  "webhook": true
- },
- "https://www.wowhead.com/news=383931": {
-  "guid": "https://www.wowhead.com/news=383931",
-  "title_en": "Blizzard Wants to Get Rid of BiS in WoW: Forever",
-  "title_ru": "Blizzard хочет избавиться от BiS в WoW: навсегда",
-  "summary_ru": "В последнем выпуске подкаста WoW: Forever старший гейм-дизайнер Эйдан Мун говорит, что хочет избавиться от идеи BiS в WoW: Forever.\nBiS, или «Лучшее в слоте», снаряжение существовало в World of Warcraft с момента его создания. Игроки стремились теоретически создать свои «лучшие» предметы для каждого слота, чтобы достичь нескольких целей по характеристикам, таких как предел меткости, предел опыта, иммунитет к критическим ударам, а также максимизировать свой урон, здоровье или ману.",
-  "link": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever",
-  "pubDate": "Thu, 19 Nov 2026 13:19:21 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56187-blizzard-wants-to-get-rid-of-bis-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1795116558,
-  "webhook": true
- },
  "https://www.wowhead.com/news=383935": {
   "guid": "https://www.wowhead.com/news=383935",
   "title_en": "Motes of Unstable Magic Now Soulbound in WoW: Forever - Gold Strategy Nerfed",
@@ -1947,6 +1921,32 @@
   "professions": false,
   "engine": "free",
   "added": 1797638615,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384307": {
+  "guid": "https://www.wowhead.com/news=384307",
+  "title_en": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
+  "title_ru": "Исправлена ​​езда на учениках паладина и чернокнижника в сегодняшних исправлениях WoW: Forever",
+  "summary_ru": "Были объявлены последние исправления Forever, в том числе исправление для паладинов и чернокнижников, которым не хватало бесплатного навыка верховой езды ученика.\n18 декабря 2026 г.\nКемпинг\nБаффы кемпинга больше не теряются, когда игрок получает аналогичный бафф.\n Примечания разработчиков: теперь положительный эффект кемпинга смещается и обеспечивает нулевое значение, пока активен положительный эффект, не связанный с кемпингом, но положительный эффект кемпинга остается на месте и возобновляет свое действие после истечения срока действия или отмены эффекта, не связанного с кемпингом.",
+  "link": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+  "pubDate": "Fri, 18 Dec 2026 19:52:49 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56550-paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1797658413,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384306": {
+  "guid": "https://www.wowhead.com/news=384306",
+  "title_en": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
+  "title_ru": "Масштабы и частота недавних изменений не будут нормой – сообщение от команды WoW: Forever",
+  "summary_ru": "Команда WoW Forever сделала заявление, отметив, что частота и масштаб недавних изменений не будут нормой в будущем. \nПривет!\nКак вы, несомненно, заметили, за последние несколько дней и недель в WoW Forever произошло множество значительных изменений: игроки впервые познакомились с новым контентом, а мы получили много новых данных.",
+  "link": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+  "pubDate": "Fri, 18 Dec 2026 19:28:19 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56548-magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1797658420,
   "webhook": true
  }
 }
