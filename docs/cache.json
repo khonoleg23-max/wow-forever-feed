@@ -1,17 +1,4 @@
 {
- "https://www.wowhead.com/news=383938": {
-  "guid": "https://www.wowhead.com/news=383938",
-  "title_en": "Blizzard Investigating Several Bugged Quests in WoW: Forever",
-  "title_ru": "Blizzard расследует несколько ошибочных квестов в WoW: Forever",
-  "summary_ru": "Официальный аккаунт BlizzardCS прокомментировал несколько квестов в базе данных Wowhead, давая игрокам понять, что они расследуют ошибки.\nПоскольку Blizzard продолжает исправлять ошибки, три квеста («Зов Земли», «Выжидание нашего времени» и «Знахарь Тиик») были конкретно названы неработающими должным образом, и BlizzardCS заявила, что проблемы изучаются.",
-  "link": "https://www.wowhead.com/news=383938/blizzard-investigating-several-bugged-quests-in-wow-forever",
-  "pubDate": "Thu, 19 Nov 2026 20:09:09 -0600",
-  "image": "https://wow.zamimg.com/uploads/blog/images/56191-blizzard-investigating-several-bugged-quests-in-wow-forever.jpg",
-  "professions": false,
-  "engine": "free",
-  "added": 1795142589,
-  "webhook": true
- },
  "https://www.wowhead.com/news=383928": {
   "guid": "https://www.wowhead.com/news=383928",
   "title_en": "Blizzard Addresses Spell Power Gear Shortage in WoW: Forever",
@@ -1947,6 +1934,19 @@
   "professions": false,
   "engine": "free",
   "added": 1797679406,
+  "webhook": true
+ },
+ "https://www.wowhead.com/news=384269": {
+  "guid": "https://www.wowhead.com/news=384269",
+  "title_en": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
+  "title_ru": "Еженедельный сброс с Талиесином и Эвителом: навсегда, затмение и последствия объявления Иона",
+  "summary_ru": "Талиесин и Эвител освещают последние новости и глубоко погружаются в соответствующие темы в «Еженедельной перезагрузке». На этой неделе последние новости Forever и Retail, обзор того, что будет в 12.2, и что объявление Ion может означать для будущего контента и ошибок.\nИон Хазикостас объявил, что Blizzard отказываются от своих устоявшихся планов по выпуску контента в будущем...",
+  "link": "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
+  "pubDate": "Sun, 20 Dec 2026 09:00:00 -0600",
+  "image": "https://wow.zamimg.com/uploads/blog/images/56518-the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions.jpg",
+  "professions": false,
+  "engine": "free",
+  "added": 1797792080,
   "webhook": true
  }
 }
