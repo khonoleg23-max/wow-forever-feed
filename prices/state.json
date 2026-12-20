@@ -1,20 +1,20 @@
 {
- "last_digest": 1797715630,
+ "last_digest": 1797803038,
  "alerts": {
   "Peacebloom": 1797683209,
   "Earthroot": 1797743680,
   "Mageroyal": 1797769970,
-  "Kingsblood": 1797683209,
+  "Kingsblood": 1797803038,
   "Goldthorn": 1797769970,
-  "Sungrass": 1797631703,
+  "Sungrass": 1797803038,
   "Black Lotus": 1797598629,
   "Thorium Ore": 1797598629,
   "Briarthorn": 1797769970,
   "Light Leather": 1797631703,
   "Bruiseweed": 1797631703,
-  "Liferoot": 1797715630,
+  "Liferoot": 1797803038,
   "Khadgar's Whisker": 1797683209,
-  "Golden Sansam": 1797598629,
+  "Golden Sansam": 1797803038,
   "Tin Ore": 1796804092,
   "Silverleaf": 1797631703,
   "Dreamfoil": 1797598629,
@@ -28,11 +28,11 @@
   "Runecloth": 1797683209,
   "Strange Dust": 1796757878,
   "Vision Dust": 1795893310,
-  "Firebloom": 1797657886,
+  "Firebloom": 1797803038,
   "Mithril Ore": 1796114979,
-  "Illusion Dust": 1797168886,
+  "Illusion Dust": 1797803038,
   "Gromsblood": 1797598629,
-  "Stranglekelp": 1797743680,
+  "Stranglekelp": 1797803038,
   "Copper Ore": 1794901184,
   "Thick Leather": 1796672894,
   "Wool Cloth": 1797769970,
@@ -43,6 +43,8 @@
   "Mageweave Cloth": 1795634123,
   "Linen Cloth": 1796630323
  },
- "wishes": {},
- "last_auto_digest": 1797715630
+ "wishes": {
+  "424230678935240714:13468": 1797803038
+ },
+ "last_auto_digest": 1797803038
 }
