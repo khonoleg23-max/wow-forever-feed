@@ -3,7 +3,7 @@
  "alerts": {
   "Peacebloom": 1798440749,
   "Earthroot": 1798497496,
-  "Mageroyal": 1798440749,
+  "Mageroyal": 1798528804,
   "Kingsblood": 1798006344,
   "Goldthorn": 1798265302,
   "Sungrass": 1798378392,
@@ -26,7 +26,7 @@
   "Rugged Leather": 1796651020,
   "Iron Ore": 1798322358,
   "Runecloth": 1797683209,
-  "Strange Dust": 1798440749,
+  "Strange Dust": 1798528804,
   "Vision Dust": 1795893310,
   "Firebloom": 1798440749,
   "Mithril Ore": 1796114979,
@@ -41,10 +41,10 @@
   "Silk Cloth": 1797631703,
   "Plaguebloom": 1797598629,
   "Mageweave Cloth": 1798067444,
-  "Linen Cloth": 1798440749
+  "Linen Cloth": 1798528804
  },
  "wishes": {
-  "424230678935240714:13468": 1798440749
+  "424230678935240714:13468": 1798528804
  },
  "last_auto_digest": 1798497496
 }
