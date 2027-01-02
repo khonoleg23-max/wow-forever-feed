@@ -1,7 +1,7 @@
 {
- "last_digest": 1798833502,
+ "last_digest": 1798914649,
  "alerts": {
-  "Peacebloom": 1798833502,
+  "Peacebloom": 1798914649,
   "Earthroot": 1798574774,
   "Mageroyal": 1798833502,
   "Kingsblood": 1798872045,
@@ -13,7 +13,7 @@
   "Light Leather": 1798574774,
   "Bruiseweed": 1798872045,
   "Liferoot": 1798574774,
-  "Khadgar's Whisker": 1798659640,
+  "Khadgar's Whisker": 1798914649,
   "Golden Sansam": 1798410322,
   "Tin Ore": 1797900344,
   "Silverleaf": 1798833502,
@@ -21,11 +21,11 @@
   "Mountain Silversage": 1798291381,
   "Arcane Crystal": 1795052070,
   "Soul Dust": 1798378392,
-  "Dream Dust": 1797441764,
+  "Dream Dust": 1798914649,
   "Large Brilliant Shard": 1794842820,
-  "Rugged Leather": 1798833502,
+  "Rugged Leather": 1798914649,
   "Iron Ore": 1798322358,
-  "Runecloth": 1798833502,
+  "Runecloth": 1798914649,
   "Strange Dust": 1798528804,
   "Vision Dust": 1795893310,
   "Firebloom": 1798440749,
@@ -46,5 +46,5 @@
  "wishes": {
   "424230678935240714:13468": 1798872045
  },
- "last_auto_digest": 1798833502
+ "last_auto_digest": 1798914649
 }
